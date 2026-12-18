@@ -3,30 +3,33 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define e = Character("Eileen")
+define a = Character("Alien")
 
 
 # The game starts here.
 
 label start:
 
+
     # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
+    # add a file (named either "bg room.png" or "bg room.jpg") to thez
     # images directory to show it.
 
-    scene bg room
+    scene bg notebook
 
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show eileen happy
+    show alien neutral
 
     # These display lines of dialogue.
 
-    e "You've created a new Ren'Py game."
+    a "Hello human."
 
-    e "Once you add a story, pictures, and music, you can release it to the world!"
+    a "This is a test...only a test..."
+
+    a "return to your work human..."
 
     # This ends the game.
 
