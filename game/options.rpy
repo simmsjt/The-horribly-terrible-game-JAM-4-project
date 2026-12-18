@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("schooldays")
+define config.name = _("xX SUPER ANIME RUMOR SIMULATOR Xx")
 define config.webaudio_required_types = [ "audio/mpeg" ]
 
 
@@ -63,7 +63,7 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-define config.main_menu_music = "theme.mp3"
+define config.main_menu_music = "themeslow.mp3"
 
 
 ## Transitions #################################################################
