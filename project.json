@@ -1,7 +1,8 @@
 {
   "build_update": false,
   "packages": [
-    "linux"
+    "linux",
+    "pc"
   ],
   "add_from": true,
   "force_recompile": true,
