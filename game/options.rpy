@@ -13,6 +13,7 @@
 ## The _() surrounding the string marks it as eligible for translation.
 
 define config.name = _("schooldays")
+define config.webaudio_required_types = [ "audio/mpeg" ]
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
