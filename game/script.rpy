@@ -9,8 +9,9 @@ define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza",callback=text_sou
 define em = Character("Emma", color="#c8c8ff",cb_name="Emma",callback=text_sounds)
 define a = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
+define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
 image eliza = Placeholder("Eliza")
-image emma = Placeholder("Emma")
+image emma happy = "emma_happy.webp"
 image alex = Placeholder("Alex")
 image doug = Placeholder("Doug")
 
@@ -77,7 +78,7 @@ label start:
     show eliza neutral at left
     with move
 
-    show emma inquisitive at right
+    show emma happy at right
     with dissolve
 
     em "Ummm, what are you doing? o_0"
@@ -145,8 +146,37 @@ label start:
 
     menu:
         "was cheating on the test?":
-            return
+            pass
         "confessed to katie?":
-            return
+            pass
+
+    em "Huh?? But he's studying all the time?"
+
+    ez "that was cheat preparation. he was preparing to cheat. right under our Noses"
+
+    em "WHAAAA? Is that really true??"
+
+    ez "yes. donot be fooled by appearances. lest you fall victim to evil conniving manipulators. like for example him"
+
+    em "Hmmm..."
+
+    em "I'll have to chew on that hahaha!! I gotta dip for now though, sorry! Great job by the way! Never doubted for a second!!"
+
+    ez "farewell"
+
+    hide emma with easeoutright
+
+    n "hook line and sinker. it really is too easy for someone like me. i almost feel bad for him, or atleast i would if he didn't start it. or atleast i would if i could feel remorse also. after lying through my teeth and eviscerating the prospects of 2 potential lovers, i exit the scene feeling Nothing. because feelings arent exactly something i do"
+
+    n "and on my way out, i cant help but overhear an exchange of words i find most intriguing"
+
+    cl "Yeah, It's not really much of a surprise considering its him, but, well. You didn't hear it from me. But someone told me he was actually cheating!" #make this italics
+
+    n "first of all it is definitely a surprise thats the sort of thing you would say if it was someone intelligent and not a moron like oh i dont know Me second of all checkmate"
+
+    n "it really is just too easy"
+
+    #end scene
+
 
     return
