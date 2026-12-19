@@ -11,14 +11,16 @@ define a = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
 define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
 image eliza = Placeholder("Eliza")
-image emma happy = "emma_happy.webp"
+image emma happy = "emma_happy_cutout.png"
 image alex = Placeholder("Alex")
 image doug = Placeholder("Doug")
+image overlay classroom = "bg classroomtrans.png"
 
 # The game starts here.
 label start:
 
     scene bg notebook
+    show overlay classroom
 
     n "greetings. my name is Eliza. "
     
@@ -178,5 +180,26 @@ label start:
 
     #end scene
 
+    #a bit later
+
+    #eliza is sitting alone at the lunch table
+
+    n "ah, the cafeteria. the classic location for Reconnaissance. at least, if you have any sense in you"
+
+    n "sitting alone at lunch everyday (minus the occasional visit from emma) might seem \"really sad\" and like im some sort of \"friendless loser\" as some have said, i am actually much closer to a \"really not sad friendless winner\" if you ask me. because being by myself means being by the numero uno smartest Bitch in the school no holds barred. and thats a very powerful ally to have."
+
+    n "one perk of this arrangement is that i get to easily listen in on other peoples conversations. so i am basically a spy. which maybe i should put on my resume incase my current career path in LSSGMS (Large Scale Swindling Global Money Scamming) doesnt pan out, like for instance i am too good at it and get bored, and i end up having to work somewhere lame like the cia."
+
+    n "currently i have extracted a lot of valuable information from people using this method such as \"you are all stupid idiots who have bullcrap conversations about nothing and will go nowhere in life.\" which is something i actually found pretty interesting when i first found out about it." 
+    n "today though, it's even more exciting. because now i get to see all the little insects in the school fall into my web of lies."
+
+    n "for a bit, i listen in intently. and then..."
+
+    cl "Do you think he's gonna get caught?? I mean cheating on an exam is one thing, but to break in and steal the answer sheet is just wild! I'd never expect a kid like him to do anything like that."
+
+    n "well well well"
+    n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but its a welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? if i consulted a hundred scholars on the subject, i suspect i would get a resounding \"nah, not really.\""
+
+    n "nothing left to do now but monitor the situation."
 
     return
