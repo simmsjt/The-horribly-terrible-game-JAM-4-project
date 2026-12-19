@@ -50,12 +50,12 @@ init python:
                 sound_count = 5
 
             for _ in range(sound_count): # This creates a sound queue based on how many characters are in the dialogue block
-                randosound = renpy.random.randint(1, 11) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
-                renpy.sound.queue(f"audio/midibell.mp3", channel="sound", loop=False) # Change "popcat" to the name of your sound file
+                randosound = renpy.random.randint(1, 4) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
+                renpy.sound.queue(f"audio/alien/a{randosound}.wav", channel="sound", loop=False)
 
         elif event == "end" or event == "slow_done":
             renpy.sound.stop(channel="sound") # This stops the text sounds if there is a pause in the dialogue or the text has finished displaying
 
-            randosound = renpy.random.randint(1, 11) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
-            renpy.sound.play(f"audio/midibell.mp3", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
+            randosound = renpy.random.randint(1, 4) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
+            renpy.sound.play(f"audio/alien/a{randosound}.wav", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
 ##############################################################################

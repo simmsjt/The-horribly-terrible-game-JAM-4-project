@@ -12,7 +12,7 @@ label start:
     $ print ("Starting the game...")
     # Show a background.
     scene bg notebook
-
+    
     # This shows a character sprite.
     show alien neutral
     # These display lines of dialogue.
