@@ -38,7 +38,7 @@ define gui.about = _p("""
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "schooldays"
+define build.name = "SUPER_ANIME_RUMOR_SIMULATOR"
 
 
 ## Sounds and music ############################################################
@@ -121,7 +121,7 @@ define config.window_hide_transition = Dissolve(.2)
 ## Controls the default text speed. The default, 0, is infinite, while any other
 ## number is the number of characters per second to type out.
 
-default preferences.text_cps = 0
+default preferences.text_cps = 25
 
 
 ## The default auto-forward delay. Larger numbers lead to longer waits, with 0
@@ -144,7 +144,7 @@ default preferences.afm_time = 15
 ## This generally should not be changed, and if it is, should always be a
 ## literal string, not an expression.
 
-define config.save_directory = "schooldays-1797562005"
+define config.save_directory = "SUPER_ANIME_RUMOR_SIMULATOR-1797562005"
 
 
 ## Icon ########################################################################
