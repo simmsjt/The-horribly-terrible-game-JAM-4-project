@@ -7,14 +7,27 @@ define alien = Character("Alien", color="#c8c8ff", callback=text_sounds)
 define n = Character(None, kind=nvl, callback=text_sounds)
 define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
 define em = Character("Emma", color="#c8c8ff",cb_name="Emma",callback=text_sounds)
-define a = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
+define ax = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
+define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex",callback=text_sounds)
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
 define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
-image eliza = Placeholder("Eliza")
-image emma happy = "emma_happy_cutout.png"
+image eliza smug silent = "eliza/elizasmugsilent.png"
+image eliza smug talking = "eliza/elizasmugtalking.png"
+image eliza neutral = "eliza/elizaneutral.png"
+image eliza happy = "eliza/elizahappy.png"
+image eliza confused = "eliza/elizaconfused.png"
+image emma happy = "emma/emmahappy.png"
+image emma confused = "emma/emmaconfused.png"
+image emma confused more = "emma/emmaconfusedmore.png"
+image emma stareyed = "emma/emmastareyed.png"
 image alex = Placeholder("Alex")
 image doug = Placeholder("Doug")
+
+#the backgrounds are technically overlays, but they are used as backgrounds so i put them here
 image overlay classroom = "bg classroomtrans.png"
+image overlay cafeteria = "bg cafeteria.png"
+#image overlay hallway = "bg hallway.png"
+#image overlay jailcell = "bg jailcell.png"
 
 
 define config.nvl_paged_rollback = True
@@ -27,8 +40,7 @@ label start:
 
     n "greetings. my name is Eliza. "
     
-    show eliza neutral
-    with dissolve
+    show eliza smug silent at center with dissolve
 
     n "i have never had a friend, and i never plan to."
 
@@ -88,15 +100,15 @@ label start:
 
     n "is that Mr Big Hotshot alex booted off his throne and crying to me for forgiveness?"
 
-    show eliza neutral at left
-    with move
+    show eliza smug silent at left with move
 
-    show emma happy at right
-    with dissolve
+    show emma happy at right with dissolve
 
     em "Ummm, what are you doing? o_0"
 
     nvl clear
+
+    #show eliza smug talking with dissolve
 
     ez "basking in my Glory... Do you mind?"
 
@@ -275,7 +287,7 @@ label cheat:
     # emma enters the classroom
 
     em "LIZAAAAAAAAA!!!"
-
+    nvl clear
     ez "can you please use your Inside voice. anyways. i have heard the craziest thing just now. you may want to strap yourself in. because it is a real doozy"
 
     em "I KNOW I KNOW!!! HES A METHLORD!!!!!!!!!!!!!!!!!! AAAAAAAAAAAAAAAAAAAA"

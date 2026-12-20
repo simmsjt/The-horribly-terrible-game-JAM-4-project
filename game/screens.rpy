@@ -391,7 +391,7 @@ style main_menu_frame:
 style main_menu_vbox:
     xalign 1.0
     xoffset -30
-    xmaximum 1200
+    xmaximum None
     yalign 0.05
     yoffset -30
 
