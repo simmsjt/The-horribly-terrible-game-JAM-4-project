@@ -11,23 +11,38 @@ define ax = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sound
 define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex",callback=text_sounds)
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
 define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
+
+#Eliza Sprites
 image eliza smug silent = "eliza/elizasmugsilent.png"
 image eliza smug talking = "eliza/elizasmugtalking.png"
 image eliza neutral = "eliza/elizaneutral.png"
 image eliza happy = "eliza/elizahappy.png"
 image eliza confused = "eliza/elizaconfused.png"
+
+#Emma Sprites
 image emma happy = "emma/emmahappy.png"
 image emma confused = "emma/emmaconfused.png"
 image emma confused more = "emma/emmaconfusedmore.png"
 image emma stareyed = "emma/emmastareyed.png"
+image emma tongue = "emma/emmatongueout.png"
+image emma armsout = "emma/emmaarmsout.png"
+image emma stareyed = "emma/emmastareyed.png"
+
+#Alex Sprites
 image alex = Placeholder("Alex")
+image alex = Placeholder("Alex")
+image alex = Placeholder("Alex")
+image alex = Placeholder("Alex")
+
+
+
 image doug = Placeholder("Doug")
 
 #the backgrounds are technically overlays, but they are used as backgrounds so i put them here
-image overlay classroom = "bg classroomtrans.png"
-image overlay cafeteria = "bg cafeteria.png"
-#image overlay hallway = "bg hallway.png"
-#image overlay jailcell = "bg jailcell.png"
+image overlay classroom = "bg/bg classroomtrans.png"
+image overlay cafeteria = "bg/bg cafeteria.png"
+image overlay hallway = "bg/bg hallway.png"
+image overlay jailcell = "bg/bg jailcell.png"
 
 
 define config.nvl_paged_rollback = True
