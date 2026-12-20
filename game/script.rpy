@@ -16,6 +16,9 @@ image alex = Placeholder("Alex")
 image doug = Placeholder("Doug")
 image overlay classroom = "bg classroomtrans.png"
 
+
+define config.nvl_paged_rollback = True
+
 # The game starts here.
 label start:
 
@@ -37,6 +40,8 @@ label start:
 
     n "exhibit a \"Emma\""
 
+    nvl clear
+
     n "the connection me and the \"emma\" human share may appear to bumbling baffoons such as her and any outside observers as something resembling the social cancer known as \"friendship,\" but this is just one out of many simple ruses in my arsenal."
 
     n "you see, unbenownst to her or anyone else, to me she is something More than a friend, she is my \"Mental Subject.\" in other words, my pawn."
@@ -45,7 +50,9 @@ label start:
 
     n "this decision would eventually prove to have a much higher Return On Investment than initially anticipated, as one day, unprompted, she came up to me and returned the favor. free of charge. and i thought to myself, \"wow, is this girl a sucker or what?\""
 
-    n "so i decided to help her again, to see if shed fall for it a second time. lo and behold, she did. "
+    n "so i decided to help her again, to see if she'd fall for it a second time. lo and behold, she did. "
+
+    nvl clear
 
     n "with every ring of pavlovs bell, she ran tail-wagging straight to her food bowl with the biggest stupidest grin on her face, somehow completely oblivious to the fact that i was taking her for a ride."
 
@@ -57,6 +64,8 @@ label start:
 
     n "but enough about that, as far more important things are at hand."
 
+    nvl clear
+
     n "today is the day the midterm results come in, and the fruits of my labor are finally within my grasp."
 
     n "because i came in first."
@@ -66,6 +75,8 @@ label start:
     n "i could just close my eyes."
 
     n "infact, i think i will do just that. because i am just so sure of myself and would never be Afraid to look at outcomes i possess 100\% steel reinforced confidence in or anything like that"
+
+    nvl clear
 
     n "thats it!"
 
@@ -84,6 +95,8 @@ label start:
     with dissolve
 
     em "Ummm, what are you doing? o_0"
+
+    nvl clear
 
     ez "basking in my Glory... Do you mind?"
 
@@ -114,7 +127,7 @@ label start:
 
     em "LOOKLOOKLOOK LOOK AT HIM DO U SEE HIM????"
     nvl clear
-    n "yes."
+    ez "yes."
 
     n "yes. i do."
 
@@ -126,7 +139,11 @@ label start:
 
     n "he thinks he's hot shit, the \"bees knees,\" if you will"
 
-    n "even just the look on his face. you dont even need to hear him speak, infact, im not sure i ever have. you can just tell he thinks hes on another level than everyone else around him, a nuerosis clearly in place to compensate for dehabilitating feelings of inferiority and insecurity."
+    n "even just the look on his face. you dont even need to hear him speak, infact, im not sure i ever have." 
+    
+    n "you can just tell he thinks hes on another level than everyone else around him, a nuerosis clearly in place to compensate for dehabilitating feelings of inferiority and insecurity."
+    
+    nvl clear
 
     n "a textbook case of projection."
 
@@ -138,6 +155,8 @@ label start:
 
     n "but feelings of love can easily turn to feelings of hate in equal measure. a switch trivial to flip to a puppetmaster such as myself"
 
+    nvl clear
+
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
     n "and as we all know, hell hath no fury like a woman scorned"
@@ -146,12 +165,15 @@ label start:
 
     ez "oh yeah. howd it slip my mind? did you hear he-"
 
+    nvl clear
+
     menu:
         "was cheating on the test?":
-            pass
+            jump cheat
         "confessed to katie?":
             pass
-
+    
+label cheat:
     em "Huh?? But he's studying all the time?"
 
     ez "that was cheat preparation. he was preparing to cheat. right under our Noses"
@@ -178,28 +200,161 @@ label start:
 
     n "it really is just too easy"
 
+    nvl clear
+
     #end scene
 
     #a bit later
 
     #eliza is sitting alone at the lunch table
 
+    show overlay cafeteria
+
     n "ah, the cafeteria. the classic location for Reconnaissance. at least, if you have any sense in you"
 
     n "sitting alone at lunch everyday (minus the occasional visit from emma) might seem \"really sad\" and like im some sort of \"friendless loser\" as some have said, i am actually much closer to a \"really not sad friendless winner\" if you ask me. because being by myself means being by the numero uno smartest Bitch in the school no holds barred. and thats a very powerful ally to have."
 
     n "one perk of this arrangement is that i get to easily listen in on other peoples conversations. so i am basically a spy. which maybe i should put on my resume incase my current career path in LSSGMS (Large Scale Swindling Global Money Scamming) doesnt pan out, like for instance i am too good at it and get bored, and i end up having to work somewhere lame like the cia."
-
+    nvl clear
     n "currently i have extracted a lot of valuable information from people using this method such as \"you are all stupid idiots who have bullcrap conversations about nothing and will go nowhere in life.\" which is something i actually found pretty interesting when i first found out about it." 
     n "today though, it's even more exciting. because now i get to see all the little insects in the school fall into my web of lies."
-
     n "for a bit, i listen in intently. and then..."
 
     cl "Do you think he's gonna get caught?? I mean cheating on an exam is one thing, but to break in and steal the answer sheet is just wild! I'd never expect a kid like him to do anything like that."
+    
+    nvl clear
 
     n "well well well"
     n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but its a welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? if i consulted a hundred scholars on the subject, i suspect i would get a resounding \"nah, not really.\""
 
     n "nothing left to do now but monitor the situation."
+    em "LIZA!!!!!"
+    nvl clear
+    ez "good evening, emma"
 
-    return
+    em "Congrats again on placing second!!!"
+
+    ez "i think you mean \"first\" that is assuming were talking about the non cheater ranking and if we are not i think i would like to end this conversation before i get really upset but anyways thank you"
+
+    n "unbenownst to her, i dont feel thankful at all. not like shed ever catch me in a lie. i expunge any and all \"gratefulness\" toxins from my body once a year on thanksgiving (which i dont celebrate because i celebrate thankstaking instead.) sort of like the purge"
+
+    em "Ohhh yeah I forgot. It's crazy!!! Can you believe that apparently he BROKE into the school to steal a bunch of stuff??? Guess he just decided to make a stop for the answer sheet as well."
+    nvl clear
+    ez "i can definitely believe that he has venom coursing through his veins which i have been trying to explain to you for literally like a year now but whatever i guess you learned your lesson now"
+
+    em "I know right!!! Isn't that cool???"
+
+    ez "what"
+
+    ez "no"
+
+    ez "stealing is basically the least cool thing there is i would challenge you to name a single thing less cool than stealing. ill wait. they teach you this in school. they teach you this in Kindergarden. do you not remember the song"
+
+    em "Uhhhhh, no? I think i was like 5 :p"
+
+    ez "wow"
+
+    ez "you should listen to it again so you understand percisely the type of demon youre dealing with here"
+
+    ez "because im not sure ill be able to protect you when push comes to shove"
+
+    ez "im sorry"
+    em ":ppp I can handle myself just fine, thank you! Besides, you're making mountain out of a molehill. I dunno, to me it's just really cool! Imagine the scene!! Partners in crime Alex and Emma, on an epic bank heist!!!! There's a bunch of close calls along the way, but by just an inch, we manage to snag the huge diamond! Then, after we've successfully made our escape, we take off our masks and marvel at our prize. Then, he turns to me, stars in his eyes, and says the perfect words~"
+
+    em "You know, Emma, this may be worth 300 zillion dollars, but from where im sitting, the only gem im seeing is-" 
+
+    ez "nothing about this scenario interests me or means anything to me at all. goodbye"
+    # end scene
+
+    # elizas class ends, bell rings
+
+    cl "I really can't believe it. I always thought he was just a little nerd. But yeah, like I said. He broke into the school. And stole a bunch of stuff. From the chemistry supplies. To make drugs."
+
+    n "wow. i always knew he had it in him. even though he didnt do it. which again is irrelevant to if its something he probably would do anyways. how does it feel, alex, that now people know the Real You."
+
+    # emma enters the classroom
+
+    em "LIZAAAAAAAAA!!!"
+
+    ez "can you please use your Inside voice. anyways. i have heard the craziest thing just now. you may want to strap yourself in. because it is a real doozy"
+
+    em "I KNOW I KNOW!!! HES A METHLORD!!!!!!!!!!!!!!!!!! AAAAAAAAAAAAAAAAAAAA"
+
+    ez "yes. isnt it terrible. to think that him of all people would be up to something so evil. actually isnt that surprising."
+
+    em "WOWOWOWOOOW and hes STILL only a junior??!? You'd have to be super smart and plugged in to some real big players to manage something like that. And can you imagine? He must be LOADED!!!!!!!!!"
+
+    ez "any marriage i can think of involving a man who steals school chemistry supplies to cook crystal meth has ended in infidelity, broken families, and many lost lives"
+
+    em "Huh???? How many of those do you know??"
+
+    ez "only one. but it was really really really bad"
+
+    em "Hmmmm......."
+
+    em "AHHHH to hell with it! The heart wants what it wants!"
+
+    ez "ok. do not say i didnt warn you"
+
+    # put end scene here but should actually continue scene on second thought
+
+    # hear gasps from another class
+
+    # eliza and emma go to see what happened
+
+    # police have arrived to arrest alex, who looks extremely confused
+
+    # emma gets between alex and the officer
+
+    em "IF YOU WANT HIM YOULL HAVE TO GET THROUGH ME!!!!!"
+
+    # the officer lightly pushes her aside, and she doesnt really do anything
+
+    # they cuff him and bring him to the police station
+
+    # end scene
+
+    # later that night
+
+    # alex is sitting alone in his cell twiddling his thumbs
+
+    # suddenly, emma sneaks up next to his cell
+
+    em "PSSSST!!!"
+
+    # alex looks over. 
+
+    ax "Huh??? What are you doing? How did you get in here??"
+
+    em "SHHHHH!! I'm here to bust you out!"
+
+    ax "Youre shushing louder than I'm whispering! Also what??? You have to get out of here."
+
+    em "No... I didn't come all the way here for nothing! Come with me, we'll make our grand escape!"
+
+    ax "Emma, I didn't do anything. Midterms end and next thing I know a bunch of armed cops bring me to the slammer in the middle of class, talking about suspicion of distribution of narcotics or something. I've never even seen alcohol for gods sake!"
+
+    ax "They're not going to find any evidence though, obviously. So I'll probably be out by tomorrow. Now again, you should really get out of here before you get in trouble too!!"
+
+    em "Wow! You're really a natural! I almost believed you for a second."
+
+    ax "I'm being serious!"
+
+    em "Oh."
+
+    em "Ok... I guess I should really leave then. But only on one condition."
+
+    ax "Yeah?"
+
+    em "Once you get out, take me on a date."
+
+    ax "What??? Um... Sure! But you really gotta get a move on!"
+
+    # emma looks estatic
+
+    em "On it!! Seeya on the outside~"
+
+    # emma leaves
+
+    alexinternal "...Guess things could be worse?" # you can see him blushing a bit
+return
