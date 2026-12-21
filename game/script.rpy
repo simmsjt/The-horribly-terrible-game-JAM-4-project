@@ -18,6 +18,14 @@ image eliza smug talking = "eliza/elizasmugtalking.png"
 image eliza neutral = "eliza/elizaneutral.png"
 image eliza happy = "eliza/elizahappy.png"
 image eliza confused = "eliza/elizaconfused.png"
+#new ones
+image eliza blush = "eliza/elizablush.png"
+image eliza blushing mouth closed = "eliza/elizablushingmouthclosed.png"
+image eliza blushing mouthopen = "eliza/elizablushingmouthopen.png" #made mouthopen one word cuz it was triggering some kind of syntax 
+image eliza flushed = "eliza/elizaflushed.png"
+image eliza nefarious = "eliza/elizanefarious.png"
+image elize pensive = "eliza/elizapensive.png"
+image eliza tears = "eliza/elizatears.png"
 
 #Emma Sprites
 image emma happy = "emma/emmahappy.png"
@@ -28,6 +36,8 @@ image emma tongue = "emma/emmatongueout.png"
 image emma armsout = "emma/emmaarmsout.png"
 image emma sad = "emma/emmasad.png"
 image emma crying = "emma/emmacrying.png"
+#new one
+image emma idk = "emma/emmaidkwhatucallthisone.png"
 
 #Alex Sprites
 image alex neutral = "alex/alexneutral.png"
@@ -35,6 +45,10 @@ image alex arrested = "alex/alexarrested.png"
 image alex love = "alex/alexlove.png"
 image alex blushing = "alex/alexblushing.png"
 image alex tongue = "alex/alextongueout.png"
+#new ones
+image alex arms up = "alex/alexarmsup.png"
+image alex indignant = "alex/alexindignant.png"
+image alex mouthopen = "alex/alexmouthopen.png"
 
 #Other Sprites
 #image doug = Placeholder("Doug")
@@ -63,7 +77,7 @@ label start:
             "route 2":
                 jump confessed_to_katie
             "route 3":
-                pass #jump route_3
+                jump route_3
             "intro":
                 pass
 
@@ -526,6 +540,12 @@ label confessed_to_katie:
 
     em "You are such an ASS you know that right? My heart is in a million pieces now!!! And you're *really* not helping!!!!!"
 
+    menu:
+    "double down":
+        pass
+    "confessed to katie?":
+        jump route_3
+
     ez "ok i am sorry." 
     
     ez "i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we had any value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet if anything"
@@ -901,3 +921,427 @@ label confessed_to_katie:
     ax "Anyways, we should both probably get going. I'll see you around?"
     em "Yep!!! Buh-bye~"
 return
+
+label route_3:
+
+    ez "ok. i am sorry. i am not particularly used to people coming to me with their Feelings nor do i quite understand what those exactly are to begin with. can you please explain to me whats Going on with you"
+
+    em "Well... I mean, I don't really know what I'm supposed to explain. Have you ever like, liked anyone?"
+
+    ez "no. why on earth would i ever do that"
+
+    em "No one chooses to fall in love! It just happens. Sometimes you don't even realize it until you're already in deep :p"
+
+    ez "you are basically describing to me the same process in which a frog unknowingly consents to being boiled to death. as if it is somehow desireable. so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which sounds harsh. but i meant it with Love"
+
+    em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on my own!"
+
+    ez "now now. that will not be necessary. because actually. i just now thought of a solution"
+
+    em "Oh??"
+
+    ez "there is an old saying. that goes \"if you cant join them, beat them.\" do you See where im going with this?"
+
+    em "Not really :p"
+
+    ez "cold. hard. revenge."
+
+    em "Hmmmm... I dunno!!!"
+
+    em "I'm not really that type of girl... Plus, technically, he didn't even do anything wrong to me :p"
+
+    ez "or did he"
+
+    em "Did he?"
+
+    ez "think about it, emma. you have what is probably the Least subtle crush anyone has ever had on another human being. and as we all know, romantic queues dont usually go over guys heads. so he knows very well you were into him. but Still went for another girl."
+
+    em "I guess... Isn't that his right though? It's not like he wanted to hurt my feelings."
+
+    ez "or did he"
+
+    em "Did he???"
+
+    ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100% Did happen and you should take it very personally. as if he punched you in the face"
+
+    em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I'm completely following you. But I guess maybe we could do something small and harmless. Just to help me feel better >:3c"
+
+    ez "splendid. i already have something in mind"
+
+    n "ok. i am now off the phone with Ms GoodyTwoShoes a representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
+
+    n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. call me a weird orange lizard with fire on its tail because i am a \"Charm Master\""
+
+    # was gonna end scene there but theres another thing i wanted to add
+
+    n "you know, i actually almost feel Bad for tricking her into thinking another girl stole her crush. and then abusing her trust in me. in order try to ruin someone elses life. for my own selfish ends. i am just about this close to feeling bad over it. but as they say, \"Close\" only counts in horseshoes and hand grenades. which is why i stay Far away from that sort of thing"
+
+    # end scene
+
+    # eliza and emma in classroom
+
+    em "PSSST!! Liza, should I go for it??"
+
+    ez "proceed"
+
+    em "Hey, did you hear that whole Alex and Katie thing?"
+
+    cl "Nah, what happened?"
+
+    em "Apparently he asked her out!"
+
+    cl "Oh, huh. Was there, like, anything else to it?"
+
+    em "Well sorta. She hasn't been in for like a day or 2 right? Word is she's playing hooky cuz she was that grossed out by him!!"
+
+    cl "...Aren't you like, super into him or something?"
+
+    em "What??? EW!! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
+
+    cl "If you say so."
+
+    em "PSSST!! Liza, how'd I do??"
+
+    ez "you did well my pupil but we still have a long road ahead of us. how shall we expand on our campaign of deception. we could say that perhaps he still watches childish cartoons for Babies. or to build on that idea. perhaps he still wears diapers"
+
+    em "Huh?? Those are boring! I wanna BURY him!!!"
+
+    ez "uh huh"
+
+    ez "what exactly do you mean by that"
+
+    em "Honestly, I'm just embarassed I was ever into him to begin with!!! I mean look at him! I'm way out of his league!! I have no idea what the hell I was thinking. Lets go for something REALLY bad!!!"
+
+    ez "well yes this is basically exactly what i was trying to explain to you"
+
+    ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was very frustrating to me"
+
+    ez "and just like dog poop, we are about to totally Smear him. and ruin his good name"
+
+    em "Ew!!"
+
+    ez "sorry. that was actually a very regretable thing to say"
+
+    em "I don't actually care, it was funny! You're really funny, Eliza. I feel bad for never telling you. But you're a super cool girl and I've always thought so!"
+
+    ez "huh"
+
+    em "Like, you're just so sure about everything. You never let anything dumb bog you down. Not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
+
+    ez "i am not sure how to respond to that"
+
+    ez "also it is sort of weird hearing you swear"
+
+    em "Oh!!! Is it bad??"
+
+    ez "um"
+
+    ez "no"
+
+    ez "i mean i guess i dont understand exactly what youre asking me but no it doesnt bother me. it is just surprising, is all"
+
+    em "Fuckshit bitch dicks piss!!!"
+
+    ez "ok. please never do that again"
+
+    em "Uhmm... Understood!!"
+
+    em "Anyways, we should probably get going now."
+
+    em "Next time I see you, I'll have thought up something that'll blow you away!"
+
+    ez "ok. i am looking forward to it"
+
+    em "Byebye!!"
+
+    ez "toodles"
+
+    n "ok. i do not know exactly what the fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though for some reason i kind of want to"
+
+    n "it is nice that she has finally Recognized my Authority as Top Dog. it makes me feel seen and respected and Powerful. but. and i cannot believe i am saying this. maybe a little Too powerful. i did not ever think of this. but if someone hangs on to your words and opinions very strongly it actually sort of feels like a big uncomfortable Weight as if what i say has a Large effect on someone elses emotional state or how they see themselves which could be Bad considering i am just a teenager whos opinions on things maybe should not be taken to heart. but thankfully my opinions on everything are objectively correct so that doesnt matter."
+
+    n "i am also slightly Scared of her, not that i am a coward. like how God sometimes fears his own creations. i will just make sure she lets me steer the ship on this operation and she does not swerve us into any Monkey Business that could potentially be undesirable. legally or otherwise"
+
+    n "i dont know exactly why i care though. because honestly. now that shes over her phase with my Arch Nemesis i kind of Dont really remember why i even care about him in the first place. he is actually very boring. all things considered. maybe i was just tired of having his name shouted in my ear everyday. and now that thats not a concern i can rest easy. im glad she has an extreme vitriolic vendetta against him, because thats about as good as proof as any that you are completely and totally Over someone"
+
+    n "also something happened when she was talking about how awesome i am. inside my Stomach. i have never felt it before, and i did not like it. there are probably Pills i can take so that that does not happen again"
+
+    # end scene
+
+    # cafeteria
+
+    em "HEY!!! Liza!!! Been looking for ya!"
+
+    ez "hello. you mentioned something about an idea that would \"rock my socks off\" last i remember. i am just itching to hear what you have cooked up
+
+    em "Yeah!!!! I'm gonna stand up on the table and tell the whole school that hes gonna kill everyone! I brought a gun to school and put it in his bag while he wasn't looking!! 
+
+    ez "um"
+
+    ez "are you serious about that. because that sounds" 
+
+    em "It sounds what??? Do you think I shouldn't?????"
+
+    ez "er"
+
+    ez "no"
+
+    ez "that is perhaps the best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it. can you follow me somewhere? we need to talk Strategy"
+
+    em "Ok!!!!!"
+
+    # end scene
+
+    # emma follows eliza to an empty classroom
+
+    # a cg of them kneeling on the floor together would be good.
+
+    em "So what's going on???"
+
+    ez "Ok!!! So what's our plan!! >:3c"
+
+    em "um. im sorry. i dont want to plant a gun anywhere. that is a really bad idea that you should not do under any circumstances"
+
+    ez "You think so????? T_T"
+
+    ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things. about how i feel about you, and, well, about us. this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
+
+    em "...Wuhhh?"
+
+    ez "the truth is. from the moment you first spoke to me. i have been Manipulating you"
+
+    em "What???? In what way?"
+
+    ez "in every way. im sorry. but our friendship, its all been fake. this entire time"
+
+    em "I don't understand... What do you mean fake??"
+
+    ez "do you know why i helped you out with homework for the first time"
+
+    em "No?"
+
+    ez "well neither do i. but do you know why i helped you out the second time"
+
+    em "No."
+
+    ez "it was to see if you would keep on helping me if i did. i didnt even think twice about your value as a person to me. so i am sorry"
+
+    em "That..."
+
+    em "What?... That doesn't make even a little sense."
+
+    ez "what"
+
+    ez "how"
+
+    em "We were both helping eachother. It was a mutual thing."
+
+    ez "yes, it was mutual. but not for me"
+
+    em "That's not how something being mutual works!!"
+
+    ez "ok. well i can own up to that. but still. that is truly how i was thinking about it at the time. and also, i think maybe i am a bad influence on you"
+
+    em "Why?"
+
+    ez "because you were such a good little girl only a few days ago, and then i convince you to do this and to do that. and now all of a sudden youve brought a gun to school"
+
+    em "..."
+
+    em "Ok, yeah... I don't really know what I was thinking there."
+
+    em "But um... Do you not like it?"
+
+    em "The new me?"
+
+    ez "what new you"
+
+    em "I'm not afraid to swear now, I'm not afraid to do crazy shit, I'm not worried about trampling over other people anymore. I thought you would... Be proud?"
+
+    ez "..."
+
+    ez "i dont want you to want to impress me, and i dont care if you swear or not. or anything like that"
+
+    ez "i dont think you really changed"
+
+    ez "i think. youre just really upset right now"
+
+    em "Huh? About what??"
+
+    ez "emma, youre not *really* over him, are you?"
+
+    em "Of course I am!!! That little four eyed fuckface? What are you on about??"
+
+    ez "well"
+
+    ez "i just dont think that you would say things like that if you didnt care anymore"
+
+    em "I-"
+
+    em "..."
+
+    em "I guess, maybe you do have a point..."
+
+    ez "oh. thats the other thing. i lied about the katie thing"
+
+    ez "sorry"
+
+    em "WHAT??????? WHY???"
+
+    ez "um"
+
+    ez "i guess i dont actually really know"
+
+    ez "i was upset that he stole first place from me. but also. i dont really know if i care about that anymore. and i am starting to wonder how much i ever really did"
+
+    ez "i think maybe i hated him because i was just tired of hearing you talk about him all the time. and i felt like if you ended up getting with him. you would probably just end up forgetting about me"
+
+    em "I would never do that!"
+
+    ez "ok"
+
+    ez "thank you"
+
+    em "You really thought so little of me??"
+
+    ez "no"
+
+    ez "i guess..."
+
+    ez "hm."
+
+    em "?"
+
+    ez "could we maybe continue this conversation Another time?"
+
+    em "No!!"
+
+    ez "why not"
+
+    em "Because we need to talk!! Now!"
+
+    ez "ok"
+
+    ez "well um"
+
+    ez "can you just not tell anybody anything i say"
+
+    em "Well duh."
+
+    ez "ok"
+
+    ez "um"
+
+    ez "i never thought badly of you. but i always felt like you were much greater than me. as a person. so i felt like it was strange that you wanted to be my friend. and i guess i felt like i would never be your priority. if there was someone else you were more excited about"
+
+    em "Why do you think that??"
+
+    ez "why do i think what"
+
+    em "That I'm so far above you?"
+
+    ez "i dont know"
+
+    ez "you have so many friends, you get along with everyone, you get so excited over everything. you seem really happy"
+
+    em "I... I feel like that's all pretty normal. I don't think I'm special or like I'm above anyone else. Is that how you see me?"
+
+    ez "well yeah"
+
+    ez "i've always envied you and your normal life. so much. that it actually kind of hurts"
+
+    em "Why do you need to be normal? I don't want a normal Liza."
+
+    ez "i want a normal liza"
+
+    ez "i dont want to feel like a manipulator or a bad guy or get angry or look down on anyone. and i dont want to feel like a different species than everyone else. do you understand? it really hurts"
+
+    em "..."
+
+    em "Liza..."
+
+    ez "sorry"
+
+    em "You shouldn't apologize."
+
+    em "I don't know what to say. That's not how I see you, not at all."
+
+    ez "what do you mean"
+
+    em "Why do you think I started acting all weird? This whole time, all I really wanted was to be like you."
+
+    ez "i dont want you to be like me"
+
+    em "But I want me to be like you!! My whole life, I've just felt like some other girl. And I thought, if only I just found the one, and somebody finally chose me, I'd finally feel like I was special instead of just a throwaway."
+
+    em "But that never happened, and that only made me feel worse. But you don't even care about things like that! You compare the things I want so bad they keep me up at night to being boiled alive without even thinking twice about it and then move on with your life without a care!! Why wouldn't I want to be like that? Oh, you're also super duper funny, for the record."
+
+    ez "is that really what you think?"
+
+    em "Yes!!!"
+
+    ez "   "
+
+    ez "sorry"
+
+    ez "im not crying. theres just. Something in my eye"
+
+    em "Silly..."
+
+    # emma wipes her tears
+
+    ez "   "
+
+    ez "um. emma"
+
+    em "Yeah?"
+
+    ez "i love you"
+
+    em "DAWWWW!! I love you too, Liza!"
+
+    ez "that feels"
+
+    ez "really. really good. to hear you say"
+
+    ez "but. i dont know if we really mean the same thing when we say that"
+
+    em "Huh? What do you mean?"
+
+    ez "I kind of meant. as more than a friend"
+
+    em "Like..."
+
+    em "A best friend?"
+
+    ez "um"
+
+    ez "i kind of meant love as in. the kind where you hold hands. and one day get married"
+
+    em "HUH?????"
+
+    em "BUT WE'RE BOTH GIRLS???????"
+
+    ez "   "
+
+    em "YOU CAN DO THAT???????????"
+
+    ez "um"
+
+    ez "i believe so"
+
+    ez "yes"
+
+    # bell rings
+
+    em "Oh!!! Lunch is over!" 
+
+    em "I'll have to get back to you on that! God, that never even crossed my mind!"
+
+    em "Oh! Before I leave-"
+
+    # emma kisses eliza 
+
+    em "Seeya!!!!~"
+
+    # SUPER ANIME RUMOR SIMULATOR: TRUE END
