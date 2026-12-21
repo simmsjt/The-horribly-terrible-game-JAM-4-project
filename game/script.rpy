@@ -189,13 +189,13 @@ label start:
 
     hide eliza smug talking with dissolve
 
-    show eliza nuetral at left with dissolve
+    show eliza neutral at left with dissolve
 
     ez "what do you think"
     
     hide emma happy with dissolve
 
-    show emma confused more with 
+    show emma confused more at right with dissolve
 
     em "OHH YEAHHHHH!! The midterms!" 
     

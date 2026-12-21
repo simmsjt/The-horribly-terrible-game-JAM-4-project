@@ -58,5 +58,5 @@ init python:
             renpy.sound.stop(channel="sound") # This stops the text sounds if there is a pause in the dialogue or the text has finished displaying
 
             randosound = renpy.random.randint(1, audio_file_count) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
-            renpy.sound.play(f"audio/mumble/{name}{randosound}.wav", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
+            #renpy.sound.play(f"audio/mumble/{name}{randosound}.wav", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
 ##############################################################################
