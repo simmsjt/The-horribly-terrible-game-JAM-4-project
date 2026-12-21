@@ -50,7 +50,7 @@ define gui.muted_color = '#003d51'
 define gui.hover_muted_color = '#005b7a'
 
 ## The colors used for dialogue and menu choice text.
-define gui.text_color = '#ffffff'
+define gui.text_color = '#f2f0e6'
 define gui.interface_text_color = '#ffffff'
 
 
@@ -83,6 +83,9 @@ define gui.notify_text_size = 24
 
 ## The size of the game's title.
 define gui.title_text_size = 75
+
+#style gui.text_font:
+ #   textshader "gui/chalk_grain.png"
 
 
 ## Main and Game Menus #########################################################

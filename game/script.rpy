@@ -4,11 +4,11 @@
 # name of the character.
 #define alien = Character("Alien", color="#c8c8ff", callback=text_sounds)
 #define ezn = Character("Eliza", kind=nvl, color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
-define n = Character(None, kind=nvl, callback=text_sounds)
+define n = Character(None, kind=nvl)
 define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
 define em = Character("Emma", color="#c8c8ff",cb_name="Emma",callback=text_sounds)
 define ax = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
-define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex",callback=text_sounds)
+define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex")
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
 define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
 
@@ -27,6 +27,7 @@ image emma stareyed = "emma/emmastareyed.png"
 image emma tongue = "emma/emmatongueout.png"
 image emma armsout = "emma/emmaarmsout.png"
 image emma sad = "emma/emmasad.png"
+image emma crying = "emma/emmacrying.png"
 
 #Alex Sprites
 image alex neutral = "alex/alexneutral.png"
@@ -45,15 +46,26 @@ image overlay cafeteria = "bg/cafeteria.png"
 image overlay hallway = "bg/hallway.png"
 image overlay jailcell = "bg/jailcell.png"
 
-
 define config.nvl_paged_rollback = True
 
 default preferences.volume.sound = 0.75
+
+define fast_out_left = MoveTransition(0.2, leave=offscreenleft)
 
 # The game starts here.
 label start:
     scene bg notebook
     show overlay classroom
+
+    menu:
+            "route 1":
+                jump cheat
+            "route 2":
+                jump confessed_to_katie
+            "route 3":
+                pass #jump route_3
+            "intro":
+                pass
 
     n "greetings. my name is Eliza. "
     
@@ -416,7 +428,9 @@ label cheat:
 
     em "IF YOU WANT HIM YOULL HAVE TO GET THROUGH ME!!!!!"
 
-    hide emma with dissolve
+    "Police Officer" "Ma'am, please step aside. We have a warrant for his arrest."
+
+    hide emma with fast_out_left
 
     show alex arrested at center with dissolve
 
@@ -432,9 +446,11 @@ label cheat:
 
     # suddenly, emma sneaks up next to his cell
 
-    show overlay jailcell with Fade(2.5, 0.0, 0.5)
+    show overlay jailcell with Fade(4, 0.2, 1)
 
     show alex neutral at center
+
+    ax "..."
 
     em "PSSSST!!!"
     
@@ -486,19 +502,21 @@ label cheat:
 
     alexinternal "...Guess things could be worse?" # you can see him blushing a bit
 
-label cionfessed_to_katie:
+label confessed_to_katie:
 
-    show emma confused
+    show emma sad
 
     em "WHAAAAAAA!!?! You have to be joking!!! T_T"
 
     ez "no"
 
+    show emma crying
+
     em "What did she end up saying???"
-    
-    show emma confused more
 
     ez "i don't know. she probably started puking everywhere and dialing 9/11. i just hope they got there in time"
+
+    show emma sad
 
     em "Huh??? Be serious!!"
 
@@ -512,7 +530,15 @@ label cionfessed_to_katie:
 
     ez "ok goodbye"
 
+    hide emma with easeoutright
+
+    show eliza smug silent
+
     n "the scene has been set"
+
+    hide eliza with dissolve
+
+    nvl clear
 
     # end scene
 
@@ -520,21 +546,40 @@ label cionfessed_to_katie:
 
     # emma and eliza at the end of a class, bell rings
 
+    n "A few days later..."
+
+    show overlay classroom with fade
+    nvl clear
+    show eliza smug silent at left with dissolve
+    show emma confused at right with easeinleft
+
     em "Hey, Liza. Did you ever hear more about Alex and Katie? T-T"
 
+    show eliza confused
+
     ez "no. did you"
+
+    show emma more confused
 
     em "Well... Not really. I haven't even seen her since, well... Y'know."
 
     cl "Oh! I heard shes ditching class now cuz she was so grossed out by that Alex kid asking her out. Poor girl, haha!"
 
+    show emma happy
+
     em "Poor??? UGGGHHH! What *I'd* give to be as \"\"\"poor\"\"\" as her :p"
+
+    hide emma with easeoutright
 
     n "even when the universe conspires to Ruin my entire life for no reason, just as often the stars align to shield me from harm like a guardian angel. my divine protectors have arranged the perfect coincidence. am i Supposed to thank them? as if i needed help getting out of such a trivial bind"
 
+    nvl clear
+
     # end scene
 
-    # eliza sits in an empty classroom
+    n "eliza sits in an empty classroom"
+
+
 
     n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals,\" and its stationed to be potentially one of the Deadliest events in human history"
 
