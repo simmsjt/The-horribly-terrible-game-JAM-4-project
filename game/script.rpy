@@ -36,8 +36,13 @@ image emma tongue = "emma/emmatongueout.png"
 image emma armsout = "emma/emmaarmsout.png"
 image emma sad = "emma/emmasad.png"
 image emma crying = "emma/emmacrying.png"
-#new one
+#new ones
 image emma idk = "emma/emmaidkwhatucallthisone.png"
+image emma pursed = "/emma/emmapursedlips.png"
+image emma browraise = "emma/emmabrowraise.png"
+image emma colonthree = "emma/emmacolonthree.png"
+image emma colonthree blush = "emma/emmacolonthreeblush.png"
+image emma arms together = "emma/emmahandsclasped.png"
 
 #Alex Sprites
 image alex neutral = "alex/alexneutral.png"
@@ -83,7 +88,7 @@ label start:
 
     n "greetings. my name is Eliza"
     
-    show eliza smug silent at center with dissolve
+    show eliza happy at center with dissolve
 
     n "i have never had a friend, and i never plan to"
 
@@ -93,9 +98,15 @@ label start:
 
     n "but every single time, i rest assured that this is not the case. it would be impossible, as i am a Master Manipulator"
 
+    nvl clear
+
     n "exhibit a \"Emma\""
 
     nvl clear
+
+    show eliza smug silent at left with move
+
+    show emma happy at right with dissolve
 
     n "the connection me and the \"emma\" human share may appear to bumbling baffoons such as her and any outside observers as something resembling the social cancer known as \"friendship,\" but this is just one out of many simple ruses in my arsenal"
 
@@ -108,6 +119,14 @@ label start:
     n "so i got curious and decided to help her again, to see if she'd fall for it a second time. lo and behold, she did"
 
     nvl clear
+
+    hide emma happy with dissolve
+
+    hide eliza smug silent with dissolve
+
+    # these happen one at a time. figuring out how to make them stop at the same time would be rly good
+
+    show eliza nefarious at center with dissolve
 
     n "with each and every ring of pavlovs bell, she ran with her tail wagging right up to her food bowl with the biggest, stupidest grin on her face, somehow completely oblivious to the fact that i was just taking her for a ride"
 
@@ -131,7 +150,12 @@ label start:
 
     n "infact, i think i will do just that. because i am just so sure of myself and would never be Afraid to look at outcomes i possess 100\% steel reinforced confidence in or anything like that"
 
+
     nvl clear
+
+    hide eliza nefarious with dissolve
+
+    show eliza smug at center with dissolve
 
     n "thats it!"
 
@@ -145,11 +169,11 @@ label start:
 
     show eliza smug silent at left with move
 
-    show emma happy at right with dissolve
+    show emma confused at right with dissolve
 
     em "Ummm, what are you doing? o_0"
 
-    show eliza smug talking
+    show eliza smug talking at left with dissolve
 
     nvl clear
 
@@ -157,11 +181,25 @@ label start:
 
     ez "basking in my Glory... Do you mind?"
 
+    hide emma confused with dissolve
+
+    show emma happy at right with dissolve
+
     em "Your glory? Whaddaya mean? :p"
 
-    ez "what do you think"
+    hide eliza smug talking with dissolve
 
-    em "OHH YEAHHHHH!! The midterms! Wait... OMG!!!! YOU DID GREAT!!?"
+    show eliza nuetral at left with dissolve
+
+    ez "what do you think"
+    
+    hide emma happy with dissolve
+
+    show emma confused more with 
+
+    em "OHH YEAHHHHH!! The midterms!" 
+    
+    em "Wait... OMG!!!! YOU DID GREAT!!?"
 
     ez "yes, im well aware. now may i savor my victory in peace?"
 
@@ -545,10 +583,10 @@ label confessed_to_katie:
     em "You are such an ASS you know that right? My heart is in a million pieces now!!! And you're *really* not helping!!!!!"
 
     menu:
-    "double down":
-        pass
-    "console her":
-        jump route_3
+        "double down":
+            pass
+        "console her":
+            jump route_3
 
     ez "ok i am sorry." 
     
@@ -1078,7 +1116,7 @@ label route_3:
 
     em "HEY!!! Liza!!! Been looking for ya!"
 
-    ez "hello. you mentioned something about an idea that would \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me
+    ez "hello. you mentioned something about an idea that would \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me"
 
     em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
 
