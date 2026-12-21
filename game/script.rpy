@@ -140,6 +140,10 @@ label start:
 
     nvl clear
 
+    hide eliza nefarious with dissolve
+    
+    show eliza happy at center with dissolve
+
     n "today is the day the midterm results come in, and the fruits of my labor are finally within my grasp"
 
     n "because i came in first"
@@ -153,9 +157,9 @@ label start:
 
     nvl clear
 
-    hide eliza nefarious with dissolve
+    hide eliza happy with dissolve
 
-    show eliza smug at center with dissolve
+    show eliza smug silent at center with dissolve
 
     n "thats it!"
 
@@ -199,17 +203,25 @@ label start:
 
     em "OHH YEAHHHHH!! The midterms!" 
     
+    hide emma confused more with dissolve
+
+    show emma stareyed at right with dissolve
     em "Wait... OMG!!!! YOU DID GREAT!!?"
 
     ez "yes, im well aware. now may i savor my victory in peace?"
 
     em "YOU GOT SECOND PLACE!!!!"
 
-    show eliza neutral
+    hide eliza nuetral
+    show eliza confused at left
 
-    ez "..."
+    ez ""
 
     ez "what"
+
+    hide eliza confused with dissolve
+
+    hide emma stareyed with dissolve
 
     n "how..."
     n "all my hard work..."
@@ -218,17 +230,26 @@ label start:
     n "nononononono"
     n "anyone but-"
 
-    show emma stareyed
+    show emma stareyed at right with dissolve
 
     em "LIZA LIZA LIZAAAAA OMG OMG OMGGG!!!"
+
+    show eliza confused at left with dissolve
 
     ez "   "
 
     em "LOOKLOOKLOOK LOOK AT HIM DO U SEE HIM????"
     nvl clear
-    ez "yes."
+
+    hide emma stareyed with dissolve
+
+    hide eliza confused with dissolve
+
+    n "yes."
 
     n "yes. i do."
+
+    show alex neutral at center with dissolve
 
     n "enter alex. a regrettable specimen only put on this earth in what was likely a conspiracy to push my already tortured psyche to its breaking point"
 
@@ -237,6 +258,8 @@ label start:
     n "his hair, his glasses, his face, his glasses again"
 
     n "he thinks he's hot shit, the \"bees knees,\" if you will"
+
+    nvl clear
 
     n "even just the look on his face. you dont even need to hear him speak, infact, im not sure i ever have" 
     
@@ -256,7 +279,9 @@ label start:
 
     nvl clear
 
-    show eliza smug silent
+    hide alex neutral with dissolve
+
+    show eliza smug silent at center with dissolve
 
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
@@ -264,7 +289,9 @@ label start:
 
     n "he will never get hired by any job ever, no woman will ever speak to him again, his life will be completely over. he will be out on the street, selling sardines from a cup for the rest of his life, and i will gleefully count the days until i get to join the groups of passerbys waiting in line to spit on him"
 
-    show eliza smug talking
+    hide eliza smug silent with dissolve
+
+    show eliza happy at center with dissolve
 
     ez "oh yeah. howd it slip my mind? did you hear he-"
 
