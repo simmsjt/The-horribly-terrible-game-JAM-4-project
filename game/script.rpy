@@ -74,7 +74,7 @@ default preferences.volume.sfx = 0.6
 # The game starts here.
 label start:
     scene bg notebook
-    show overlay classroom
+    show overlay hallway
 
     menu:
             "route 1":
@@ -997,49 +997,145 @@ return
 
 label route_3:
 
+    show overlay hallway with fade
+
+    show eliza neutral at left with dissolve
+
+    show emma crying at right with dissolve
+
     ez "ok. i am sorry. i am not particularly used to people coming to me with their Feelings nor do i quite understand what those exactly are to begin with. can you please explain to me whats Going on with you"
+
+    hide emma crying with dissolve
+    
+    show emma tongue at right with dissolve
 
     em "Wellll, I mean, I don't really know what I'm supposed to explain... Have you ever like, liked someone?"
 
     ez "no. why on earth would i ever do that"
 
+    hide emma tongue with dissolve
+
+    show emma browraise at right with dissolve
+
     em "No one chooses to fall in love! It just kinda happens. Sometimes you don't even realize it until you're already in deep :p"
+
+    hide eliza neutral with dissolve
+
+    show eliza happy at left with dissolve
 
     ez "you are basically describing to me the same process in which a frog lets itself get boiled to death. as if it is somehow desireable. so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which might sound harsh. but i meant it with Love"
 
+    hide emma browraise with dissolve 
+
+    show emma crying at right with dissolve
+
     em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on by myself!!"
+
+    hide eliza happy with dissolve
+
+    show eliza nefarious at left with dissolve
 
     ez "now now. that will not be necessary. because actually. i have just now thought of a solution"
 
+    hide emma crying with dissolve
+
+    show emma pursed at right with dissolve
+
     em "Oh??"
+
+    hide eliza nefarious with dissolve
+
+    show eliza happy at left with dissolve
 
     ez "there is an old saying. and its opposite. that goes, \"if you cant join them, beat them.\" do you See where im going with this?"
 
+    hide emma pursed with dissolve
+
+    show emma tongue at right with dissolve
+
     em "Not really :p"
 
+    hide eliza happy with dissolve
+
+    show eliza nefarious at left with dissolve
+
     ez "cold. hard. revenge."
+
+    hide eliza nefarious with dissolve
+
+    hide emma tongue with dissolve
+
+    show eliza happy at left with dissolve
+
+    show emma browraise at right with dissolve
 
     em "Hmmmmmm... I dunno!!!"
 
     em "I'm not really that type of girl... Plus, technically, he didn't even do me wrong :p"
 
+    hide eliza happy with dissolve
+
+    show eliza smug silent at left with dissolve 
+
     ez "or did he"
+
+    hide emma browraise with dissolve
+
+    show emma pursed at right with dissolve
 
     em "Did he?"
 
+    hide eliza smug silent with dissolve
+
+    show eliza smug talking at left with dissolve
+
     ez "think about it, emma. you have what is probably the Least subtle crush anyone has ever had on another human being. and as we all know, romantic queues dont Usually go over guys heads. so he knows very well you were into him. but still went for another girl"
+
+    hide emma pursed with dissolve
+
+    show emma sad at right with dissolve
 
     em "I guess... Isn't that his right though? It's not like he wanted to hurt my feelings."
 
+    hide eliza smug talking with dissolve
+
+    show eliza happy at left with dissolve
+
     ez "or did he"
+
+    hide emma sad with dissolve
+
+    show emma crying at right with dissolve
 
     em "Did he???"
 
+    hide eliza happy with dissolve
+
+    show eliza neutral at left with dissolve
+
     ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100% Did happen and you should take it very personally. as if he came up to you punched you in the face"
 
-    em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I completely follow you. But I guess maybe we could do something small and harmless. Just to help me cheer up >:3c"
+    hide emma crying with dissolve
+
+    show emma tongue at right with dissolve
+
+    em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I completely follow you. But I guess maybe we could do something small and harmless." 
+
+    hide emma tongue with dissolve
+
+    show emma arms together at right with dissolve
+    
+    em "Just to help me cheer up >:3c"
+
+    hide eliza neutral with dissolve
+    
+    show eliza smug silent at left with dissolve
 
     ez "splendid. i already have something in mind"
+
+    hide emma arms together with dissolve
+
+    hide eliza smug silent with dissolve
 
     n "ok. i am now off the phone with Ms GoodyTwoShoes representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
 
@@ -1049,7 +1145,7 @@ label route_3:
 
     # end scene
 
-    # eliza and emma in classroom
+    show overlay classroom with dissolve
 
     em "PSSST!! Liza, should I go for it??"
 
@@ -1401,7 +1497,7 @@ label route_3:
 
     em "BUT WE'RE BOTH GIRLS???????"
 
-    ez "   "
+    ez " "
 
     em "YOU CAN DO THAT???????????"
 
