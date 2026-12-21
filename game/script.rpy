@@ -532,9 +532,9 @@ label confessed_to_katie:
 
     show emma crying
 
-    em "What did she end up saying???"
+    em "What did she say???"
 
-    ez "i don't know. she probably started puking everywhere and dialing 9/11. i just hope they got there in time"
+    ez "i don't know. she probably started puking everywhere and dialing 9/11. hopefully they got there in time"
 
     show emma sad
 
@@ -547,16 +547,16 @@ label confessed_to_katie:
     menu:
     "double down":
         pass
-    "confessed to katie?":
+    "console her":
         jump route_3
 
     ez "ok i am sorry." 
     
-    ez "i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we had any value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet if anything"
+    ez "i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we held value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet"
 
     em "You. Are. IMPOSSIBLE!! I'm leaving!"
 
-    ez "ok goodbye"
+    ez "ok. goodbye"
 
     hide emma with easeoutright
 
@@ -574,7 +574,9 @@ label confessed_to_katie:
 
     # emma and eliza at the end of a class, bell rings
 
-    n "A few days later..."
+    # n "A few days later..."
+
+    # make the above an image, just like a black screen with the text in the komika font works
 
     show overlay classroom with fade
     nvl clear
@@ -585,23 +587,23 @@ label confessed_to_katie:
 
     show eliza confused
 
-    ez "no. did you?"
+    ez "no. did you"
 
     show emma more confused
 
     em "Well... Not really. I haven't even seen her since, well... Y'know."
 
-    cl "Oh! I heard shes ditching class now cuz she was so grossed out by that Alex kid asking her out. Poor girl, haha!"
+    cl "Oh! I heard that Alex kid grossed her out so much she's skipping class now. Poor girl, haha!"
 
     show eliza smug silent
 
     show emma happy
 
-    em "Poor??? UGGGHHH! What *I'd* give to be as \"\"\"poor\"\"\" as her :p"
+    em "Poor??? UGGGHHH! What I'd give to be as \"\"\"poor\"\"\" as she is :p"
 
     hide emma with easeoutright
 
-    n "even when the universe conspires to Ruin my entire life for no reason, just as often the stars align to shield me from harm like a guardian angel. my divine protectors have arranged the perfect coincidence. am i Supposed to thank them? as if i needed help getting out of such a trivial bind"
+    n "even when the universe conspires to Ruin my entire life for no reason, just as often the stars align to shield me from harm like a guardian angel. my divine protectors have now arranged for me the perfect coincidence. am i Supposed to thank them? as if i ever needed their help"
 
     hide eliza with dissolve
 
@@ -609,11 +611,9 @@ label confessed_to_katie:
 
     # end scene
 
-    n "*eliza sits in an empty classroom*"
-
     show eliza neutral at center with dissolve
 
-    n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals,\" and its stationed to be potentially one of the Deadliest events in human history"
+    n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals\" and its poised to be potentially one of the Deadliest events in human history"
 
     nvl clear
 
@@ -623,7 +623,7 @@ label confessed_to_katie:
 
     show alex tongue at right with easeinright
 
-    n "...perhaps besides what im about to do right now. Forgive me in advance"
+    n "...perhaps besides what im about to do right now. Forgive me"
 
     # I HAVE A RLY COOL IDEA FOR A CG HERE
 
@@ -631,19 +631,21 @@ label confessed_to_katie:
 
     show eliza smug talking
 
-    ez "greetings, alex."
+    ez "greetings, alex"
 
-    ax "Uhhm... Hi? How are you doing?"
+    ax "Uhhm... Hi? How are you?"
 
     ez "i trust today is finding you well?"
 
     ax "Yeah! I wasn't expecting to get the top score. You did crazy as well! You should feel proud."
 
-    ez "let us just \"cut the crap\" and skip the Niceties. because we both know very well the game that we are playing here, no?"
+    ez "let us just \"cut the crap\" and skip the Niceties. because we both know very well the Game that we are playing here, no?"
     show alex neutral
-    ax "Uhhhhh... I *don't* think I do? Sorry, but did I like do something to upset you? My bad if so."
+    ax "Uhhhhh... I *don't* think I do? Sorry, but did I do something to upset you? My bad if so."
 
-    ez "feigning ignorance. a possibility i already calculated far before you even barged into my vicinity. but you will have to think Bigger and Better if you want to wriggle your way out of this conundrum like the little worm you are. because, dear alex, your days are numbered"
+    ez "feigning ignorance. a possibility i already calculated far before you even barged into my vicinity. but you will have to think Bigger and Better if you want to wriggle your way out of this conundrum like the little worm you are"
+    
+    ez "because, dear alex, your days are numbered"
 
     ax "Huh??? Are you threatening me?????"
 
@@ -651,13 +653,13 @@ label confessed_to_katie:
 
     ax "That's not true!! That never happened! I've only spoken to her like twice!"
 
-    ez "now now. dont shoot the messenger. im just here to deliver news that some other person made up."
+    ez "now now. dont shoot the messenger. im just here to deliver News. that some other person made up."
 
-    ez "anyways, how are you planning to spend your final days as an integrated member of society?"
+    ez "anyways, just out of curiosity, how do you plan to spend you last days before your total exile from society?"
 
-    ax "Ok, well. I mean it sucks that people believe fake embarassing stuff about me now. But I think you're kind of overblowing it. I mean I'll live, its not the end of the world or anything."
+    ax "Ok, well. I mean it sucks that people believe fake embarassing stuff about me now. But I think you're kind of overblowing it. I mean I'll live, its not like it's the end of the world or anything."
 
-    ez "it is. for you. it is so embarassing that it is hilarious that you have failed to figure this out. i have not figured out how to laugh properly yet. because i have been too busy. but if i had, you would see that i am just absolutely dying right now. your future has been. \"put in a pack.\" as the cool kids might say."
+    ez "it is. for you. it is so embarassing that it is hilarious that you have failed to figure that out. i have not quite cracked the case on how to laugh properly yet. because i have been too busy. but if i had, you would see that i am just absolutely dying right now. your future has been. \"put in a pack.\" as the cool kids might say."
 
     show alex neutral
 
@@ -675,11 +677,13 @@ label confessed_to_katie:
 
     ez "huh"
 
-    ez "wow you really are an idiot like i already knew that but jesus"
+    ez "wow so you really are an idiot i already knew that but like jesus"
 
-    ez "you seriously didnt know?"
+    ez "you seriously didnt know"
 
     ax "No??"
+
+    ez "how"
 
     ez "she only ever talks about you and like very loudly she actually Very Loudly shouts about you in the hall not even all that far away from you a lot of the time. how did you never notice this"
 
@@ -687,11 +691,11 @@ label confessed_to_katie:
 
     show alex neutral
     
-    ax "Ok ok also, why do you think she would try to ruin my reputation cuz of any of this also? Like why do you think she even has the ability to completely destroy my future like you're saying?"
+    ax "Ok ok also, why do you think she would try to ruin my reputation cuz of any of this also? And like why do you think she even has the ability to completely destroy my future like you're saying?"
 
     ez "hmmm oh i dont know perhaps because she Does. you see, she has connections everywhere. and whatever she wants, its safe to assume, she gets."
 
-    ax "Ok, so like, is she in the mob??? What are you implying?"
+    ax "Ok, so like, is she in the mob???"
 
     ez "no. but she has allies in this school everywhere you look"
 
@@ -699,31 +703,31 @@ label confessed_to_katie:
 
     ez "in a manner of speaking, yes"
 
-    ax "Do you think she's going to sic them all on me over this, and then like, what, they're all just gonna conspire together to ruin me?"
+    ax "Do you think she's going to sic them all on me over this, and then like, what, they're all just gonna conspire together to ruin me forever?"
 
-    ez "yes. percisely. how did it take you this long to connect the dots"
+    ez "yes. percisely. how did it take you This long to connect the dots"
 
     ax "What??? That doesn't even make sense."
 
     ax "I mean she isn't even like. I mean, I don't know doesn't like she just have a pretty normal amount of friends, maybe a little more? And half of them are in the Zodiac club, so not really the scariest girls I've seen."
 
-    ez "first of all. i would not underestimate the zodiac club. for your own safety. because, i will let you in on a little secret. despite what they told the teachers, it's not *really* about zodiac signs. do with that what you will"
+    ez "first of all. i would not underestimate the zodiac club. for your own safety. because i will let you in on a little secret. despite what they told the teachers, it's not *really* about zodiac signs. do with that what you will"
 
-    ez "second of all. ok lets say she only has what like 30 friends. if 30 people all come together and decide to ambush you and beat you to death until youre nothing but a bloody pulp, could you give me a rough estimate on the odds of you making it out alive?"
+    ez "second of all. ok. lets say she only has what like 30 friends. if 30 people all come together and ambush you and beat you to death until youre nothing but a bloody pulp, could you give me a rough estimate your odds of survival?"
 
     ax "Do you seriously think she would or is even capable of doing that?"
 
     ez "potentially. that's why it's best to stay on her good side. like I do. because you dont want to test her and find out"
 
-    ax "Ok, Whatever. Let's say you're right. Is there any reason I wouldn't just go up to her and clear things up?"
+    ax "Ok, Whatever. Let's just say you're right. Is there any reason I wouldn't just go up to her and clear things up?"
 
     ez "   "
 
-    ez "yes because that would be a terrible idea. it would only make your current predicament much, much worse."
+    ez "yes because that would be a terrible idea. it would only make your current predicament much, Much worse."
 
     ax "And how do you figure that?"
 
-    ez "sorry. you will have to ask me again later. which you should. because i am telling you, i am really your last chance at survival"
+    ez "sorry. but you will have to ask me again later. which you should. because i am telling you, i am really your last chance at survival here"
 
     ax "Ok, cool, whatever that means. Good talk, byebye now."
 
@@ -738,7 +742,7 @@ label confessed_to_katie:
     
     show eliza neutral at left with dissolve
 
-    n "tch!! he thinks he's just gonna squirm on out of this mess. it's true, he could completely foil my plans. and despite my best efforts, it seems he does understand the move he now needs to make. but, there still is a line of attack. he doesn't know where emma is at most or maybe any given times. there's still time to dig his grave. my only move now is to Escalate, as soon as possible"
+    n "tch! he thinks he's just gonna squirm out of this. it's true, he could completely foil my efforts. and despite my impeccable subterfuge, it seems he does understand what the move is he has to make. but, there still is a line of attack. he doesn't know where emma is at most or maybe any given times. there's still time to dig his grave. my only move now is to Escalate, as soon as possible"
 
     n "think, eliza, think!"
 
@@ -753,32 +757,30 @@ label confessed_to_katie:
     show eliza smug silent
     n "thats it..."
 
-    n "the monster inside him has finally been revealed to the world"
+    n "the monster that was inside him all along has finally been revealed to the world"
 
-    n "and all i have to do now, is accelerate his demise"
+    n "and all i have to do now is accelerate his demise"
     nvl clear
-
-    n "*eliza stands atop her lunchtable*"
     
     show eliza at center with move
 
     show eliza smug talking
     nvl clear
-    ez "ATTENTION!! if you care about bringing justice for katie, then i suggest you listen closely"
+    ez "ATTENTION!! if you care about bringing justice for katie and her family, then i suggest you listen closely"
 
     ez "for too long, this wolf in sheeps clothing has been allowed to walk among us"
 
     ez "as for how long he was planning this, no one may ever know"
 
-    ez "this may not be the first time, but what we can say for certain, is that if immediate action is not taken, it will not be the last"
+    ez "this may not even be the first time. but what we can say for certain. is that if immediate action is not taken. it will certainly not be the last"
 
-    ez "you may think hes gone insane, but i promise, he will kill again!"
+    ez "you may think hes gone insane, but i promise. he will kill again!"
 
     # cafeteria gasps
 
     cl "GASP!"
 
-    ez "we all know who im talking about, but theres something no one else has quite pieced together yet. you see, alex has a secret identity. he is also known to many even outside this school"
+    ez "now, we all know who im talking about, but theres something no one else has quite pieced together yet. you see, the man in question has a secret identity. he is also known to many even outside this school"
 
     ez "as the Zodiac Killer. now why do i say that? becau-"
 
@@ -807,13 +809,13 @@ label confessed_to_katie:
     show eliza smug talking
     ez "its terrible. and he needs to be locked up. before he claims more lives. this town will never be the same"
 
-    ez "why do you sound so Excited"
+    ez "why do you sound Excited"
     show emma stareyed
     em "ARE YOU CRAZY??? I'M THE ONE THAT FOUNDED THE ZODIAC CLUB YOU BIG DUMMY!"
 
     ez "what"
 
-    ez "shouldnt you guys of all people be tackling him to the ground and beating him with batons then"
+    ez "so shouldnt you guys of all people be tackling him to the ground and beating him with batons then"
     show emma happy  
     em "What exactly do you think the zodiac club is??"
 
@@ -829,7 +831,7 @@ label confessed_to_katie:
     show eliza confused
     ez "what"
     show eliza smug talking
-    ez "ok maybe trying to make sense out of anything any of you people think or do has been a complete waste of time and i should give up on being a manipulator and pick up knitting or something"
+    ez "ok maybe trying to make sense out of anything any of you people think or do has been a complete waste of time. and i should give up on being a manipulator and pick up knitting or something"
     
     ez "it was fun while it lasted. but now i am so bored. so i will be leaving now. good bye"
     show emma happy
@@ -854,7 +856,7 @@ label confessed_to_katie:
     show emma at right with easeinright
     show emma happy 
 
-    ax "Could we maybe talk? Um... alone? If that's not too weird or anything?"
+    ax "Could we maybe talk? Um... alone? If that's not too weird or anything."
 
     em "OF COURSE!!!"
 
@@ -870,17 +872,17 @@ label confessed_to_katie:
 
     show emma confused
 
-    ax "Ok, well... God, this is all so weird. Basically, Eliza told me a lot of crazy stuff. And I thought she was out of her mind. But after all the things that've been happening, I don't really know for sure what's real and what's not anymore."
+    ax "Ok, well... God, this is all so weird. Basically, Eliza told me a lot of crazy stuff. And I thought she was out of her mind. But after all the things that've been happening, I don't really know for sure what's real and what's not."
     show emma stareyed
-    ax "So I'm sorry if this is awkward, but she told me you'd be upset because people think I asked out Katie, well apparently people think I killed Katie and I'm like this famous serial killer or something. But basically, none of that is true. It's all just dumb rumors. Are we good?"
+    ax "So I'm sorry if this is awkward, but she told me you'd be upset with me because people think I asked out Katie, well, apparently people think I killed Katie and I'm like this famous serial killer or something. But basically, none of that is true. It's all just dumb rumors. Are we good?"
     show emma sad
     em "Really???"
 
-    ax "Why do you look so dissapointed??"
+    ax "Why do you look dissapointed??"
 
     em "Sorry!! I just uhh, get really excited about dumb stuff. I don't know!"
 
-    ax "It's fine, I guess. But no, sorry if you were expecting something else, but the truth is I'm just not really that interesting of a person."
+    ax "Umm. That's fine, I guess. But no, sorry if you were expecting something else, but the truth is I'm just not really that interesting of a person."
 
     show emma happy
 
@@ -888,12 +890,12 @@ label confessed_to_katie:
 
     show alex tongue
 
-    ax "Oh yeah? Name one :p"
+    ax "Oh yeah? Like what."
     show alex neutral 
 
     em "Ummm, wellllll. I just don't know you that well!!! But I'm sure if I did, you'd have tons of cool stories and all that kinda stuff."
     show alex blushing
-    ax "Would you uhh... Like to, get to know me better?..."
+    ax "Would you uhh... Like to, get to know me better?.."
     
     em "I would!!"
 
@@ -901,17 +903,19 @@ label confessed_to_katie:
     show emma stareyed
     em "So its a date!?!???!"
 
-    ax "Huh?? Oh.. Um, sure!!"
+    ax "Huh?? Oh.. Um, sure!"
 
     em "REALLY???!?!?"
     show alex love
-    ax "Yes really. You're super pretty and I never even considered that you'd give me the time of day."
+    ax "Yes really. You're super pretty and I never would have even considered that you'd give me the time of day."
     
     em "WOWOWOWOOWWW~ You really mean that??"
 
-    ax "Um, yes."
+    ax "Um, yeah."
     show emma confused
     em "Actually wait, I do have one question."
+
+    ax "What is it?"
     show emma confused more
     em "You saw all the love letters in your locker, half the girls in our grade would date you in a heartbeat. So um... I guess I'm just curious as to why you'd pick me specifically?"
     show alex blushing
@@ -930,35 +934,35 @@ label route_3:
 
     ez "ok. i am sorry. i am not particularly used to people coming to me with their Feelings nor do i quite understand what those exactly are to begin with. can you please explain to me whats Going on with you"
 
-    em "Well... I mean, I don't really know what I'm supposed to explain. Have you ever like, liked anyone?"
+    em "Wellll, I mean, I don't really know what I'm supposed to explain... Have you ever like, liked someone?"
 
     ez "no. why on earth would i ever do that"
 
-    em "No one chooses to fall in love! It just happens. Sometimes you don't even realize it until you're already in deep :p"
+    em "No one chooses to fall in love! It just kinda happens. Sometimes you don't even realize it until you're already in deep :p"
 
-    ez "you are basically describing to me the same process in which a frog unknowingly consents to being boiled to death. as if it is somehow desireable. so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which sounds harsh. but i meant it with Love"
+    ez "you are basically describing to me the same process in which a frog lets itself get boiled to death. as if it is somehow desireable. so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which might sound harsh. but i meant it with Love"
 
-    em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on my own!"
+    em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on by myself!!"
 
-    ez "now now. that will not be necessary. because actually. i just now thought of a solution"
+    ez "now now. that will not be necessary. because actually. i have just now thought of a solution"
 
     em "Oh??"
 
-    ez "there is an old saying. that goes \"if you cant join them, beat them.\" do you See where im going with this?"
+    ez "there is an old saying. and its opposite. that goes, \"if you cant join them, beat them.\" do you See where im going with this?"
 
     em "Not really :p"
 
     ez "cold. hard. revenge."
 
-    em "Hmmmm... I dunno!!!"
+    em "Hmmmmmm... I dunno!!!"
 
-    em "I'm not really that type of girl... Plus, technically, he didn't even do anything wrong to me :p"
+    em "I'm not really that type of girl... Plus, technically, he didn't even do me wrong :p"
 
     ez "or did he"
 
     em "Did he?"
 
-    ez "think about it, emma. you have what is probably the Least subtle crush anyone has ever had on another human being. and as we all know, romantic queues dont usually go over guys heads. so he knows very well you were into him. but Still went for another girl."
+    ez "think about it, emma. you have what is probably the Least subtle crush anyone has ever had on another human being. and as we all know, romantic queues dont Usually go over guys heads. so he knows very well you were into him. but still went for another girl"
 
     em "I guess... Isn't that his right though? It's not like he wanted to hurt my feelings."
 
@@ -966,19 +970,17 @@ label route_3:
 
     em "Did he???"
 
-    ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100% Did happen and you should take it very personally. as if he punched you in the face"
+    ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100% Did happen and you should take it very personally. as if he came up to you punched you in the face"
 
-    em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I'm completely following you. But I guess maybe we could do something small and harmless. Just to help me feel better >:3c"
+    em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I completely follow you. But I guess maybe we could do something small and harmless. Just to help me cheer up >:3c"
 
     ez "splendid. i already have something in mind"
 
-    n "ok. i am now off the phone with Ms GoodyTwoShoes a representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
+    n "ok. i am now off the phone with Ms GoodyTwoShoes representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
 
-    n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. call me a weird orange lizard with fire on its tail because i am a \"Charm Master\""
+    n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. because. call me a weird orange lizard with fire on its tail the way i am a \"Charm Master\""
 
-    # was gonna end scene there but theres another thing i wanted to add
-
-    n "you know, i actually almost feel Bad for tricking her into thinking another girl stole her crush. and then abusing her trust in me. in order try to ruin someone elses life. for my own selfish ends. i am just about this close to feeling bad over it. but as they say, \"Close\" only counts in horseshoes and hand grenades. which is why i stay Far away from that sort of thing"
+    n "you know, i actually almost feel Bad for tricking her into thinking another girl stole her crush. and then abusing her trust in me. in order try to ruin someone elses life. for my own selfish ends. i am just about this close to feeling bad over it. but as they say, \"Close\" only counts in horseshoes and hand grenades. the sorts of things i stay Far away from"
 
     # end scene
 
@@ -994,21 +996,21 @@ label route_3:
 
     em "Apparently he asked her out!"
 
-    cl "Oh, huh. Was there, like, anything else to it?"
+    cl "Oh, huh. Was there, like, something else that happened?"
 
     em "Well sorta. She hasn't been in for like a day or 2 right? Word is she's playing hooky cuz she was that grossed out by him!!"
 
     cl "...Aren't you like, super into him or something?"
 
-    em "What??? EW!! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
+    em "What??? EW!! No! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
 
     cl "If you say so."
 
     em "PSSST!! Liza, how'd I do??"
 
-    ez "you did well my pupil but we still have a long road ahead of us. how shall we expand on our campaign of deception. we could say that perhaps he still watches childish cartoons for Babies. or to build on that idea. perhaps he still wears diapers"
+    ez "you did well my pupil but we still have a long road ahead of us. how shall we expand on our campaign of deception. we could say that perhaps he still watches childish cartoons for Babies. or to build on that idea. perhaps he even still wears diapers"
 
-    em "Huh?? Those are boring! I wanna BURY him!!!"
+    em "Huh?? Those sound boring! I wanna BURY him!!!"
 
     ez "uh huh"
 
@@ -1018,7 +1020,7 @@ label route_3:
 
     ez "well yes this is basically exactly what i was trying to explain to you"
 
-    ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was very frustrating to me"
+    ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was making me very frustrated"
 
     ez "and just like dog poop, we are about to totally Smear him. and ruin his good name"
 
@@ -1026,15 +1028,15 @@ label route_3:
 
     ez "sorry. that was actually a very regretable thing to say"
 
-    em "I don't actually care, it was funny! You're really funny, Eliza. I feel bad for never telling you. But you're a super cool girl and I've always thought so!"
+    em "I don't actually care, it was funny! You're really funny, Eliza. Y'know I feel bad for never telling you. But you're a super cool girl, and I've always thought so!"
 
     ez "huh"
 
-    em "Like, you're just so sure about everything. You never let anything dumb bog you down. Not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
+    em "Like, you're just so sure about everything. You never let anything dumb bog you down, not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
 
-    ez "i am not sure how to respond to that"
+    ez "i am not exactly sure how to respond to that"
 
-    ez "also it is sort of weird hearing you swear"
+    ez "also. it is sort of Odd hearing you swear"
 
     em "Oh!!! Is it bad??"
 
@@ -1042,7 +1044,7 @@ label route_3:
 
     ez "no"
 
-    ez "i mean i guess i dont understand exactly what youre asking me but no it doesnt bother me. it is just surprising, is all"
+    ez "i mean i guess i dont understand exactly what youre asking me but no it doesnt bother me. it is just surprising. is all"
 
     em "Fuckshit bitch dicks piss!!!"
 
@@ -1050,7 +1052,7 @@ label route_3:
 
     em "Uhmm... Understood!!"
 
-    em "Anyways, we should probably get going now."
+    em "Anyways, I guess we should probably get going now."
 
     em "Next time I see you, I'll have thought up something that'll blow you away!"
 
@@ -1060,15 +1062,15 @@ label route_3:
 
     ez "toodles"
 
-    n "ok. i do not know exactly what the fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though for some reason i kind of want to"
+    n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
     n "it is nice that she has finally Recognized my Authority as Top Dog. it makes me feel seen and respected and Powerful. but. and i cannot believe i am saying this. maybe a little Too powerful. i did not ever think of this. but if someone hangs on to your words and opinions very strongly it actually sort of feels like a big uncomfortable Weight as if what i say has a Large effect on someone elses emotional state or how they see themselves which could be Bad considering i am just a teenager whos opinions on things maybe should not be taken to heart. but thankfully my opinions on everything are objectively correct so that doesnt matter."
 
-    n "i am also slightly Scared of her, not that i am a coward. like how God sometimes fears his own creations. i will just make sure she lets me steer the ship on this operation and she does not swerve us into any Monkey Business that could potentially be undesirable. legally or otherwise"
+    n "i am also slightly Scared of her, not in a way that would i am a perhaps a coward. more like how God sometimes fears his own creations. i will just make sure she lets me steer the ship on this operation and she does not swerve us into any Monkey Business that could potentially be undesirable. legally or otherwise"
 
-    n "i dont know exactly why i care though. because honestly. now that shes over her phase with my Arch Nemesis i kind of Dont really remember why i even care about him in the first place. he is actually very boring. all things considered. maybe i was just tired of having his name shouted in my ear everyday. and now that thats not a concern i can rest easy. im glad she has an extreme vitriolic vendetta against him, because thats about as good as proof as any that you are completely and totally Over someone"
+    n "i dont know exactly why i care though. because honestly. now that shes over her phase with my Arch Nemesis i kind of Dont really remember why i even care about him in the first place. he is actually kind of very boring. maybe i was just tired of having his name screeched in my ear everyday. and now that thats not a concern i can rest easy. im glad she has an extreme vitriolic vendetta against him, because thats about as good as proof as any that you are completely and totally Over someone"
 
-    n "also something happened when she was talking about how awesome i am. inside my Stomach. i have never felt it before, and i did not like it. there are probably Pills i can take so that that does not happen again"
+    n "also something happened to me when she was talking about how awesome i am. inside my Stomach. i have never felt it before, and i did not like it. i assume there are Pills i can take so that that does not happen again"
 
     # end scene
 
@@ -1076,9 +1078,9 @@ label route_3:
 
     em "HEY!!! Liza!!! Been looking for ya!"
 
-    ez "hello. you mentioned something about an idea that would \"rock my socks off\" last i remember. i am just itching to hear what you have cooked up
+    ez "hello. you mentioned something about an idea that would \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me
 
-    em "Yeah!!!! I'm gonna stand up on the table and tell the whole school that hes gonna kill everyone! I brought a gun to school and put it in his bag while he wasn't looking!! 
+    em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
 
     ez "um"
 
@@ -1090,7 +1092,7 @@ label route_3:
 
     ez "no"
 
-    ez "that is perhaps the best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it. can you follow me somewhere? we need to talk Strategy"
+    ez "that is perhaps the Best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it. can you follow me somewhere? we need to talk Strategy"
 
     em "Ok!!!!!"
 
@@ -1100,23 +1102,23 @@ label route_3:
 
     # a cg of them kneeling on the floor together would be good.
 
-    em "So what's going on???"
+    em "Ok!!! So what's our plan!! >:3c"
 
-    ez "Ok!!! So what's our plan!! >:3c"
+    ez "um. im sorry. i dont want to plant a gun anywhere. that is a really bad idea that you should not do under any circumstances"
 
-    em "um. im sorry. i dont want to plant a gun anywhere. that is a really bad idea that you should not do under any circumstances"
+    em "You think so????? T_T"
 
-    ez "You think so????? T_T"
-
-    ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things. about how i feel about you, and, well, about us. this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
+    ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things about myseelf. about how i feel about you, and, well, about us. this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
 
     em "...Wuhhh?"
 
-    ez "the truth is. from the moment you first spoke to me. i have been Manipulating you"
+    ez "the truth is. from the moment you first spoke to me"
+    
+    ez "i have been Manipulating you"
 
-    em "What???? In what way?"
+    em "What???? How?"
 
-    ez "in every way. im sorry. but our friendship, its all been fake. this entire time"
+    ez "in every way. im sorry. but our friendship. its all been fake. this entire time"
 
     em "I don't understand... What do you mean fake??"
 
@@ -1140,11 +1142,11 @@ label route_3:
 
     em "We were both helping eachother. It was a mutual thing."
 
-    ez "yes, it was mutual. but not for me"
+    ez "mutual for you, but, and im sorry again, not for me"
 
     em "That's not how something being mutual works!!"
 
-    ez "ok. well i can own up to that. but still. that is truly how i was thinking about it at the time. and also, i think maybe i am a bad influence on you"
+    ez "ok. but still. that is truly how i was thinking about it at the time. atleast. and also, i think maybe i am a bad influence on you"
 
     em "Why?"
 
@@ -1160,11 +1162,13 @@ label route_3:
 
     ez "what new you"
 
+    em "Umm."
+
     em "I'm not afraid to swear now, I'm not afraid to do crazy shit, I'm not worried about trampling over other people anymore. I thought you would... Be proud?"
 
     ez "..."
 
-    ez "i dont want you to want to impress me, and i dont care if you swear or not. or anything like that"
+    ez "i dont want you to try to impress me, and i dont care if you swear or not. or anything like that"
 
     ez "i dont think you really changed"
 
@@ -1178,7 +1182,7 @@ label route_3:
 
     ez "well"
 
-    ez "i just dont think that you would say things like that if you didnt care anymore"
+    ez "i just dont think that you would really say things like that if you didnt care anymore"
 
     em "I-"
 
@@ -1194,9 +1198,9 @@ label route_3:
 
     ez "um"
 
-    ez "i guess i dont actually really know"
+    ez "i guess i dont actually know"
 
-    ez "i was upset that he stole first place from me. but also. i dont really know if i care about that anymore. and i am starting to wonder how much i ever really did"
+    ez "i was upset that he stole first place from me. but also. i dont really know if i care about that anymore. and i am starting to wonder to what extent i ever really did"
 
     ez "i think maybe i hated him because i was just tired of hearing you talk about him all the time. and i felt like if you ended up getting with him. you would probably just end up forgetting about me"
 
@@ -1236,7 +1240,7 @@ label route_3:
 
     ez "um"
 
-    ez "i never thought badly of you. but i always felt like you were much greater than me. as a person. so i felt like it was strange that you wanted to be my friend. and i guess i felt like i would never be your priority. if there was someone else you were more excited about"
+    ez "i never thought badly of you. but ive always felt like you were much greater than me. as a person. so it was strange to me that you wanted to be my friend. and i assumed i would never be your priority. if there was someone else that you were more excited about"
 
     em "Why do you think that??"
 
@@ -1246,13 +1250,17 @@ label route_3:
 
     ez "i dont know"
 
-    ez "you have so many friends, you get along with everyone, you get so excited over everything. you seem really happy"
+    ez "you have so many friends, you get along with everyone, you always get so excited over everything"
+    
+    ez "you seem really happy"
 
     em "I... I feel like that's all pretty normal. I don't think I'm special or like I'm above anyone else. Is that how you see me?"
 
     ez "well yeah"
 
-    ez "i've always envied you and your normal life. so much. that it actually kind of hurts"
+    ez "i've always envied you and your normal life" 
+    
+    ez "so much. that it actually kind of hurts"
 
     em "Why do you need to be normal? I don't want a normal Liza."
 
@@ -1274,11 +1282,13 @@ label route_3:
 
     em "Why do you think I started acting all weird? This whole time, all I really wanted was to be like you."
 
+    ez "huh"
+
     ez "i dont want you to be like me"
 
-    em "But I want me to be like you!! My whole life, I've just felt like some other girl. And I thought, if only I just found the one, and somebody finally chose me, I'd finally feel like I was special instead of just a throwaway."
+    em "But I want me to be like you!! My whole life, I've always felt like just another girl. And I thought, if only I just found the one, and somebody finally chose me, I'd finally feel like I was special instead of just a throwaway."
 
-    em "But that never happened, and that only made me feel worse. But you don't even care about things like that! You compare the things I want so bad they keep me up at night to being boiled alive without even thinking twice about it and then move on with your life without a care!! Why wouldn't I want to be like that? Oh, you're also super duper funny, for the record."
+    em "But that never happened, and that only made me feel worse. But you don't even care about things like that! You compare the things I want so bad i lose sleep at night to being boiled alive in a pot without even thinking twice about it and then move on with your life without a care!! Why wouldn't I want to be like you? Oh, you're also super duper funny, for the record!"
 
     ez "is that really what you think?"
 
@@ -1320,7 +1330,7 @@ label route_3:
 
     ez "um"
 
-    ez "i kind of meant love as in. the kind where you hold hands. and one day get married"
+    ez "i kind of meant love as in. the kind where you hold hands. and one day get Married"
 
     em "HUH?????"
 
@@ -1338,14 +1348,14 @@ label route_3:
 
     # bell rings
 
-    em "Oh!!! Lunch is over!" 
+    em "Oh!!! Looks like lunch is over!" 
 
-    em "I'll have to get back to you on that! God, that never even crossed my mind!"
+    em "We'll definitely talk later! God, that never even crossed my mind!!"
 
     em "Oh! Before I leave-"
 
     # emma kisses eliza 
 
-    em "Seeya!!!!~"
+    em "Seeya!!!!<3"
 
     # SUPER ANIME RUMOR SIMULATOR: TRUE END
