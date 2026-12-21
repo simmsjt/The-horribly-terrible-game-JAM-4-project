@@ -526,7 +526,9 @@ label confessed_to_katie:
 
     em "You are such an ASS you know that right? My heart is in a million pieces now!!! And you're *really* not helping!!!!!"
 
-    ez "ok i am sorry. i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we had any value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet if anything"
+    ez "ok i am sorry." 
+    
+    ez "i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we had any value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet if anything"
 
     em "You. Are. IMPOSSIBLE!! I'm leaving!"
 
