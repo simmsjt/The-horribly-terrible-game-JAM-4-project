@@ -41,7 +41,8 @@ init python:
 
 ##############################################################################
     # This function makes the continuous text sounds
-    def text_sounds(event, interact=False, character=None,  **kwargs):
+    def text_sounds(event, interact=False, name=None, audio_file_count=1,  **kwargs):
+        
         if event == "show":  # When textbox is shown
             what = renpy.store._last_say_what # This grabs the text that was most recently spoken on-screen
             if what:
@@ -50,12 +51,12 @@ init python:
                 sound_count = 5
 
             for _ in range(sound_count): # This creates a sound queue based on how many characters are in the dialogue block
-                randosound = renpy.random.randint(1, 1) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
-                renpy.sound.queue(f"audio/mumble/{character}{randosound}.wav", channel="sound", loop=False)
+                randosound = renpy.random.randint(1, audio_file_count) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
+                renpy.sound.queue(f"audio/mumble/{name}{randosound}.wav", channel="sound", loop=False)
 
         elif event == "end" or event == "slow_done":
             renpy.sound.stop(channel="sound") # This stops the text sounds if there is a pause in the dialogue or the text has finished displaying
 
-            randosound = renpy.random.randint(1, 1) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
-            renpy.sound.play(f"audio/mumble/{character}{randosound}.wav", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
+            randosound = renpy.random.randint(1, audio_file_count) # This generates a random number between 1 and 11 inclusive. Change this based on how many sound files you have
+            renpy.sound.play(f"audio/mumble/{name}{randosound}.wav", channel="sound", loop=False) # This plays one final uninterrupted sound at the end of the dialogue block
 ##############################################################################

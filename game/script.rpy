@@ -5,7 +5,7 @@
 #define alien = Character("Alien", color="#c8c8ff", callback=text_sounds)
 #define ezn = Character("Eliza", kind=nvl, color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
 define n = Character(None, kind=nvl)
-define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
+define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza", callback=text_sounds)
 define em = Character("Emma", color="#c8c8ff",cb_name="Emma",callback=text_sounds)
 define ax = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
 define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex")
@@ -48,9 +48,9 @@ image overlay jailcell = "bg/jailcell.png"
 
 define config.nvl_paged_rollback = True
 
-default preferences.volume.sound = 0.75
-
 define fast_out_left = MoveTransition(0.2, leave=offscreenleft)
+
+default preferences.volume.sfx = 0.6
 
 # The game starts here.
 label start:
@@ -504,7 +504,9 @@ label cheat:
 
 label confessed_to_katie:
 
-    show emma sad
+    show emma sad at right
+
+    show eliza smug talking at left
 
     em "WHAAAAAAA!!?! You have to be joking!!! T_T"
 
@@ -534,9 +536,9 @@ label confessed_to_katie:
 
     show eliza smug silent
 
-    n "the scene has been set"
-
     hide eliza with dissolve
+
+    n "the scene has been set"
 
     nvl clear
 
@@ -551,19 +553,21 @@ label confessed_to_katie:
     show overlay classroom with fade
     nvl clear
     show eliza smug silent at left with dissolve
-    show emma confused at right with easeinleft
+    show emma confused at right with easeinright
 
     em "Hey, Liza. Did you ever hear more about Alex and Katie? T-T"
 
     show eliza confused
 
-    ez "no. did you"
+    ez "no. did you?"
 
     show emma more confused
 
     em "Well... Not really. I haven't even seen her since, well... Y'know."
 
     cl "Oh! I heard shes ditching class now cuz she was so grossed out by that Alex kid asking her out. Poor girl, haha!"
+
+    show eliza smug silent
 
     show emma happy
 
@@ -573,21 +577,33 @@ label confessed_to_katie:
 
     n "even when the universe conspires to Ruin my entire life for no reason, just as often the stars align to shield me from harm like a guardian angel. my divine protectors have arranged the perfect coincidence. am i Supposed to thank them? as if i needed help getting out of such a trivial bind"
 
+    hide eliza with dissolve
+
     nvl clear
 
     # end scene
 
-    n "eliza sits in an empty classroom"
+    n "*eliza sits in an empty classroom*"
 
-
+    show eliza neutral at center with dissolve
 
     n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals,\" and its stationed to be potentially one of the Deadliest events in human history"
 
+    nvl clear
+
     # alex comes in
+
+    show eliza confused
+
+    show alex tongue at right with easeinright
 
     n "...perhaps besides what im about to do right now. Forgive me in advance"
 
     # I HAVE A RLY COOL IDEA FOR A CG HERE
+
+    nvl clear
+
+    show eliza smug talking
 
     ez "greetings, alex."
 
@@ -598,7 +614,7 @@ label confessed_to_katie:
     ax "Yeah! I wasn't expecting to get the top score. You did crazy as well! You should feel proud."
 
     ez "let us just \"cut the crap\" and skip the Niceties. because we both know very well the game that we are playing here, no?"
-
+    show alex neutral
     ax "Uhhhhh... I *don't* think I do? Sorry, but did I like do something to upset you? My bad if so."
 
     ez "feigning ignorance. a possibility i already calculated far before you even barged into my vicinity. but you will have to think Bigger and Better if you want to wriggle your way out of this conundrum like the little worm you are. because, dear alex, your days are numbered"
@@ -617,6 +633,8 @@ label confessed_to_katie:
 
     ez "it is. for you. it is so embarassing that it is hilarious that you have failed to figure this out. i have not figured out how to laugh properly yet. because i have been too busy. but if i had, you would see that i am just absolutely dying right now. your future has been. \"put in a pack.\" as the cool kids might say."
 
+    show alex neutral
+
     ax "How the heck could this ruin my entire future?"
 
     ez "you really dont know?"
@@ -624,6 +642,8 @@ label confessed_to_katie:
     ax "No!"
 
     ez "wow. you really are quite dense. let me dumb it down to your level. emma like alex. emma think alex like other girl. emma go BIG angry and ruin alex life. capisce?"
+
+    show alex blushing
 
     ax "Emma likes me??"
 
@@ -639,6 +659,8 @@ label confessed_to_katie:
 
     ax "I don't know?? I mean I heard stuff like that a few times I guess but I didn't really think that hard about it. I honestly assumed maybe she was just making fun of me or something. I mean, she's like, WAY out of my league."
 
+    show alex neutral
+    
     ax "Ok ok also, why do you think she would try to ruin my reputation cuz of any of this also? Like why do you think she even has the ability to completely destroy my future like you're saying?"
 
     ez "hmmm oh i dont know perhaps because she Does. you see, she has connections everywhere. and whatever she wants, its safe to assume, she gets."
@@ -680,8 +702,15 @@ label confessed_to_katie:
     ax "Ok, cool, whatever that means. Good talk, byebye now."
 
     # end scene
+    hide alex with dissolve
+    hide eliza with dissolve
+    
+    nvl clear
+    show overlay cafeteria with fade
+    n "*eliza sits alone at the lunchroom*"
 
-    # eliza alone at the lunchroom
+    
+    show eliza neutral at left with dissolve
 
     n "tch!! he thinks he's just gonna squirm on out of this mess. it's true, he could completely foil my plans. and despite my best efforts, it seems he does understand the move he now needs to make. but, there still is a line of attack. he doesn't know where emma is at most or maybe any given times. there's still time to dig his grave. my only move now is to Escalate, as soon as possible"
 
@@ -695,14 +724,20 @@ label confessed_to_katie:
 
     n "yes..."
 
+    show eliza smug silent
     n "thats it..."
 
     n "the monster inside him has finally been revealed to the world"
 
     n "and all i have to do now, is accelerate his demise"
+    nvl clear
 
-    # eliza gets up on her table
+    n "*eliza stands atop her lunchtable*"
+    
+    show eliza at center with move
 
+    show eliza smug talking
+    nvl clear
     ez "ATTENTION!! if you care about bringing justice for katie, then i suggest you listen closely"
 
     ez "for too long, this wolf in sheeps clothing has been allowed to walk among us"
@@ -715,38 +750,45 @@ label confessed_to_katie:
 
     # cafeteria gasps
 
+    cl "GASP!"
+
     ez "we all know who im talking about, but theres something no one else has quite pieced together yet. you see, alex has a secret identity. he is also known to many even outside this school"
 
     ez "as the Zodiac Killer. now why do i say that? becau-"
 
+    
     # sfx of fangirl shrieks
 
-    # all the zodiac club girls start going crazy
+    n "*all the zodiac club girls start going crazy*"
 
     ez "   "
+
+    show eliza confused at left with move
 
     ez "what is happening exactly"
 
     # emma comes up to her
 
+    show emma confused at right with easeinright
+
     em "LIZALIZALIZALIZALIZALIZAAAAAAAAAAAAAAAA!!!!"
 
     em "IS IT TRUE????!? ISITTRUEISITRUEISITRUE?!?!?!?@!!"
-
+    show eliza neutral 
     ez "um"
-
+    
     ez "yes"
-
+    show eliza smug talking
     ez "its terrible. and he needs to be locked up. before he claims more lives. this town will never be the same"
 
     ez "why do you sound so Excited"
-
+    show emma stareyed
     em "ARE YOU CRAZY??? I'M THE ONE THAT FOUNDED THE ZODIAC CLUB YOU BIG DUMMY!"
 
     ez "what"
 
     ez "shouldnt you guys of all people be tackling him to the ground and beating him with batons then"
-
+    show emma happy  
     em "What exactly do you think the zodiac club is??"
 
     ez "uhh"
@@ -756,37 +798,56 @@ label confessed_to_katie:
     ez "or something"
 
     ez "why arent you trying to capture him. why are you just Standing there"
-
+    show emma stareyed
     em "CUZ THE ZODIAC KILLER IS THE DREAMIEST MOST PERFECT GUY EVER!!!! AND HES BEEN MY CRUSH ALL ALONG!!!!!!! AAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-
+    show eliza confused
     ez "what"
-
+    show eliza smug talking
     ez "ok maybe trying to make sense out of anything any of you people think or do has been a complete waste of time and i should give up on being a manipulator and pick up knitting or something"
-
+    
     ez "it was fun while it lasted. but now i am so bored. so i will be leaving now. good bye"
-
+    show emma happy
     em "SEEYA!!!~"
-
+    hide emma with easeoutright
     # end scene
+    hide eliza with dissolve
+    show overlay hallway
+    
+    nvl clear
+    n "*alex opens his locker to find it stuffed with love letters*"
 
-    # alex opens his locker to find it stuffed with love letters
-
+    show alex tongue at center with dissolve
     # he looks overwhelmed 
 
     # he sees emma pass by and calls out to her
 
-    ax "Oh! Hey, uh, Emma! Could we maybe talk? Um... alone? If that's not too weird or anything?"
+    ax "Oh! Hey, uh, Emma!"
+
+    show alex blushing
+    show alex at left with move
+    show emma at right with easeinright
+    show emma happy 
+
+    ax "Could we maybe talk? Um... alone? If that's not too weird or anything?"
 
     em "OF COURSE!!!"
+
+    hide alex dissolve
+    hide emma disolve
+    show overlay classroom
+    show alex blushing at left
+    show emma stareyed at right
 
     # they enter the empty classroom
 
     em "What's going on??? :3c"
 
+    show emma confused
+
     ax "Ok, well... God, this is all so weird. Basically, Eliza told me a lot of crazy stuff. And I thought she was out of her mind. But after all the things that've been happening, I don't really know for sure what's real and what's not anymore."
-
+    show emma stareyed
     ax "So I'm sorry if this is awkward, but she told me you'd be upset because people think I asked out Katie, well apparently people think I killed Katie and I'm like this famous serial killer or something. But basically, none of that is true. It's all just dumb rumors. Are we good?"
-
+    show emma sad
     em "Really???"
 
     ax "Why do you look so dissapointed??"
@@ -795,43 +856,46 @@ label confessed_to_katie:
 
     ax "It's fine, I guess. But no, sorry if you were expecting something else, but the truth is I'm just not really that interesting of a person."
 
+    show emma happy
+
     em "Don't say that!! I'm sure there's loads of interesting things about you!!"
 
+    show alex tongue
+
     ax "Oh yeah? Name one :p"
+    show alex neutral 
 
     em "Ummm, wellllll. I just don't know you that well!!! But I'm sure if I did, you'd have tons of cool stories and all that kinda stuff."
-
+    show alex blushing
     ax "Would you uhh... Like to, get to know me better?..."
-
+    
     em "I would!!"
 
     ax "Then, if it's ok with you, I'd like to get to know you better too."
-
+    show emma stareyed
     em "So its a date!?!???!"
 
     ax "Huh?? Oh.. Um, sure!!"
 
     em "REALLY???!?!?"
-
+    show alex love
     ax "Yes really. You're super pretty and I never even considered that you'd give me the time of day."
-
+    
     em "WOWOWOWOOWWW~ You really mean that??"
 
     ax "Um, yes."
-
+    show emma confused
     em "Actually wait, I do have one question."
-
+    show emma confused more
     em "You saw all the love letters in your locker, half the girls in our grade would date you in a heartbeat. So um... I guess I'm just curious as to why you'd pick me specifically?"
-
+    show alex blushing
     ax "Well I mean. I don't know..."
 
     ax "They don't really want to date me. They want to date the zodiac killer. And I don't really feel like I could be a good zodiac killer."
-
+    show emma happy
     em "Well I like you, serial murderer or not!!!"
-
+    show alex neutral
     ax "I don't think you should still like me even if I was killing people, but still, thank you!!"
-
     ax "Anyways, we should both probably get going. I'll see you around?"
-
     em "Yep!!! Buh-bye~"
 return
