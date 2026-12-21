@@ -2,7 +2,7 @@
 
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
-define alien = Character("Alien", color="#c8c8ff", callback=text_sounds)
+#define alien = Character("Alien", color="#c8c8ff", callback=text_sounds)
 #define ezn = Character("Eliza", kind=nvl, color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
 define n = Character(None, kind=nvl, callback=text_sounds)
 define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza",callback=text_sounds)
@@ -29,27 +29,27 @@ image emma armsout = "emma/emmaarmsout.png"
 image emma stareyed = "emma/emmastareyed.png"
 
 #Alex Sprites
-image alex = Placeholder("Alex")
-image alex = Placeholder("Alex")
-image alex = Placeholder("Alex")
-image alex = Placeholder("Alex")
+image alex neutral = "alex/alexneutral.png"
+image alex arrested = "alex/alexarrested.png"
+image alex love = "alex/alexlove.png"
+image alex blushing = "alex/alexblushing.png"
+image alex tongue = "alex/alextongueout.png"
 
-
-
-image doug = Placeholder("Doug")
+#Other Sprites
+#image doug = Placeholder("Doug")
+#image alien = "alien.png"
 
 #the backgrounds are technically overlays, but they are used as backgrounds so i put them here
-image overlay classroom = "bg/bg classroomtrans.png"
-image overlay cafeteria = "bg/bg cafeteria.png"
-image overlay hallway = "bg/bg hallway.png"
-image overlay jailcell = "bg/bg jailcell.png"
+image overlay classroom = "bg/classroom.png"
+image overlay cafeteria = "bg/cafeteria.png"
+image overlay hallway = "bg/hallway.png"
+image overlay jailcell = "bg/jailcell.png"
 
 
 define config.nvl_paged_rollback = True
 
 # The game starts here.
 label start:
-
     scene bg notebook
     show overlay classroom
 
@@ -121,6 +121,8 @@ label start:
 
     em "Ummm, what are you doing? o_0"
 
+    show eliza smug talking
+
     nvl clear
 
     #show eliza smug talking with dissolve
@@ -137,6 +139,8 @@ label start:
 
     em "YOU GOT SECOND PLACE!!!!"
 
+    show eliza neutral
+
     ez "..."
 
     ez "what"
@@ -147,6 +151,8 @@ label start:
     n "no....." 
     n "nononononono"
     n "anyone but-"
+
+    show emma stareyed
 
     em "LIZA LIZA LIZAAAAA OMG OMG OMGGG!!!"
 
@@ -184,11 +190,15 @@ label start:
 
     nvl clear
 
+    show eliza smug silent
+
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
     n "and as we all know, hell hath no fury like a woman scorned"
 
     n "he will never get hired by any job ever, no woman will ever speak to him again, his life will be completely over. he will be out on the street, selling sardines from a cup for the rest of his life, and i will gleefully count the days until i get to join the groups of passerbys waiting in line to spit on him"
+
+    show eliza smug talking
 
     ez "oh yeah. howd it slip my mind? did you hear he-"
 
@@ -201,11 +211,16 @@ label start:
             pass
     
 label cheat:
+    
+    show emma confused
+    
     em "Huh?? But he's studying all the time?"
 
     ez "that was cheat preparation. he was preparing to cheat. right under our Noses"
 
     em "WHAAAA? Is that really true??"
+
+    show emma confused more
 
     ez "yes. donot be fooled by appearances. lest you fall victim to evil conniving manipulators. like for example him"
 
@@ -235,7 +250,9 @@ label cheat:
 
     #eliza is sitting alone at the lunch table
 
-    show overlay cafeteria
+    show overlay cafeteria with fade
+
+    show eliza smug silent at center with dissolve
 
     n "ah, the cafeteria. the classic location for Reconnaissance. at least, if you have any sense in you"
 
@@ -255,8 +272,15 @@ label cheat:
     n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but its a welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? if i consulted a hundred scholars on the subject, i suspect i would get a resounding \"nah, not really.\""
 
     n "nothing left to do now but monitor the situation."
+
+
+    show eliza smug silent at left with dissolve
+    show emma happy right with dissolve
+
     em "LIZA!!!!!"
     nvl clear
+    show eliza smug talking
+
     ez "good evening, emma"
 
     em "Congrats again on placing second!!!"
@@ -266,16 +290,26 @@ label cheat:
     n "unbenownst to her, i dont feel thankful at all. not like shed ever catch me in a lie. i expunge any and all \"gratefulness\" toxins from my body once a year on thanksgiving (which i dont celebrate because i celebrate thankstaking instead.) sort of like the purge"
 
     em "Ohhh yeah I forgot. It's crazy!!! Can you believe that apparently he BROKE into the school to steal a bunch of stuff??? Guess he just decided to make a stop for the answer sheet as well."
+    
     nvl clear
+    
     ez "i can definitely believe that he has venom coursing through his veins which i have been trying to explain to you for literally like a year now but whatever i guess you learned your lesson now"
 
+    show emma stareyed
+
     em "I know right!!! Isn't that cool???"
+
+    show eliza confused
 
     ez "what"
 
     ez "no"
 
+    show eliza neutral
+
     ez "stealing is basically the least cool thing there is i would challenge you to name a single thing less cool than stealing. ill wait. they teach you this in school. they teach you this in Kindergarden. do you not remember the song"
+
+    show emma more confused
 
     em "Uhhhhh, no? I think i was like 5 :p"
 
@@ -286,6 +320,9 @@ label cheat:
     ez "because im not sure ill be able to protect you when push comes to shove"
 
     ez "im sorry"
+
+    show emma happy
+
     em ":ppp I can handle myself just fine, thank you! Besides, you're making mountain out of a molehill. I dunno, to me it's just really cool! Imagine the scene!! Partners in crime Alex and Emma, on an epic bank heist!!!! There's a bunch of close calls along the way, but by just an inch, we manage to snag the huge diamond! Then, after we've successfully made our escape, we take off our masks and marvel at our prize. Then, he turns to me, stars in his eyes, and says the perfect words~"
 
     em "You know, Emma, this may be worth 300 zillion dollars, but from where im sitting, the only gem im seeing is-" 
@@ -295,11 +332,20 @@ label cheat:
 
     # elizas class ends, bell rings
 
-    cl "I really can't believe it. I always thought he was just a little nerd. But yeah, like I said. He broke into the school. And stole a bunch of stuff. From the chemistry supplies. To make drugs."
+    show overlay classroom with fade
 
+    show emma smug silent at center with dissolve
+
+    cl "I really can't believe it. I always thought he was just a little nerd. But yeah, like I said. He broke into the school. And stole a bunch of stuff. From the chemistry supplies. To make drugs."
+    
     n "wow. i always knew he had it in him. even though he didnt do it. which again is irrelevant to if its something he probably would do anyways. how does it feel, alex, that now people know the Real You."
 
     # emma enters the classroom
+
+    play music "audio/peanutbutterIntense.ogg" fadein 2.0
+
+    show eliza move left
+    show emma happy at right with dissolve
 
     em "LIZAAAAAAAAA!!!"
     nvl clear
@@ -323,17 +369,25 @@ label cheat:
 
     ez "ok. do not say i didnt warn you"
 
-    # put end scene here but should actually continue scene on second thought
-
     # hear gasps from another class
 
+    cl "Oh my god! The cops are here! Theyre arresting him right now!"
+
     # eliza and emma go to see what happened
+
+    show overlay hallway with fade
 
     # police have arrived to arrest alex, who looks extremely confused
 
     # emma gets between alex and the officer
 
+    show emma armsout at center with dissolve
+
     em "IF YOU WANT HIM YOULL HAVE TO GET THROUGH ME!!!!!"
+
+    hide emma with dissolve
+
+    show alex arrested at center with dissolve
 
     # the officer lightly pushes her aside, and she doesnt really do anything
 
@@ -347,15 +401,25 @@ label cheat:
 
     # suddenly, emma sneaks up next to his cell
 
-    em "PSSSST!!!"
+    show overlay jailcell with fade
 
+    show alex neutral at center
+
+    em "PSSSST!!!"
+    
+    show alex at left with move
+    show emma sad at right with dissolve
     # alex looks over. 
 
     ax "Huh??? What are you doing? How did you get in here??"
 
+    show emma stareyed
+
     em "SHHHHH!! I'm here to bust you out!"
 
     ax "Youre shushing louder than I'm whispering! Also what??? You have to get out of here."
+
+    show emma happy
 
     em "No... I didn't come all the way here for nothing! Come with me, we'll make our grand escape!"
 
@@ -375,6 +439,8 @@ label cheat:
 
     em "Once you get out, take me on a date."
 
+    show alex love
+
     ax "What??? Um... Sure! But you really gotta get a move on!"
 
     # emma looks estatic
@@ -382,6 +448,8 @@ label cheat:
     em "On it!! Seeya on the outside~"
 
     # emma leaves
+
+    show alex blushing
 
     alexinternal "...Guess things could be worse?" # you can see him blushing a bit
 return
