@@ -758,7 +758,7 @@ label confessed_to_katie:
 
     # end scene
 
-    show overlay empty classroom
+    show overlay emptyclassroom
 
     n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals\" and its poised to be potentially one of the Deadliest events in human history"
 
@@ -1155,7 +1155,7 @@ return
 label route_3:
 
     show overlay hallway with fade
-g
+
     show eliza neutral at left with dissolve
 
     show emma crying at right with dissolve
