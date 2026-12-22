@@ -1155,7 +1155,7 @@ return
 label route_3:
 
     show overlay hallway with fade
-
+g
     show eliza neutral at left with dissolve
 
     show emma crying at right with dissolve
