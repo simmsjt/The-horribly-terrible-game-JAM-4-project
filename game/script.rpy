@@ -77,6 +77,9 @@ image overlay emptyclassroom = "bg/emptyclassroom.png"
 image cg ending1 = "cg/methlord.png"
 image cg ending2 = "cg/zodiac.png"
 image cg ending3 = "cg/true.png"
+image cg kissing = "cg/kissing.png"
+image cg confession = "cg/confession.png"
+image cg dreamcometrue = "cg/dreamcometrue.png"
 
 #flags
 default persistent.ending_one_reached = False
@@ -719,6 +722,7 @@ label secondchoice:
     n "the scene has been set"
 
     nvl clear
+    window hide
 
     # end scene
 
@@ -726,12 +730,14 @@ label secondchoice:
 
     # emma and eliza at the end of a class, bell rings
 
-    # n "A few days later..."
+    scene black with dissolve
+    n "A few days later..."
 
     # make the text above an image, just like a black screen with the text in the komika font works
 
     # idek if this matters tbh
 
+    scene bg notebook
     show overlay classroom with fade
     nvl clear
     show eliza neutral at left with dissolve
@@ -1721,6 +1727,8 @@ label route_3:
 
     show eliza pensive
 
+    play music "audio/peanutbutterIntense.ogg" fadeout 1.0 fadein 1.0
+
     ez "i guess..."
 
     show eliza pensive2
@@ -1877,7 +1885,7 @@ label route_3:
     hide eliza 
     with dissolve
 
-    # emma wipes her tears, insert cg
+    scene cg dreamcometrue with dissolve
 
     ez "   "
 
@@ -1941,7 +1949,6 @@ label route_3:
 
     # bell rings sfx
     
-
     show emma happy
 
     em "Oh!!! Looks like lunch is over!" 
@@ -1956,8 +1963,7 @@ label route_3:
     hide eliza 
     with dissolve
 
-    # emma kisses eliza, insert cg
-
+    scene cg kissing with dissolve
     em "Seeya!!!!<3"
 
     nvl clear
