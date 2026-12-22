@@ -547,7 +547,7 @@ label cheat:
 
     em "Hmmmm......."
 
-    show emma armstogether
+    show emma arms together
 
     em "AHHHH to hell with it!! The heart wants what it wants!"
 
@@ -1045,7 +1045,7 @@ label confessed_to_katie:
 
     show alex at left with move
     show emma at right with easeinright
-    show emma armstogether 
+    show emma arms together 
 
     show alex mouthopen
 
@@ -1097,7 +1097,7 @@ label confessed_to_katie:
     show alex neutral blush
     ax "Would you uhh... Like to, get to know me better?.."
     
-    show emma armstogether
+    show emma arms together
 
     em "I would!!"
     show alex neutral
@@ -1148,7 +1148,7 @@ label confessed_to_katie:
     ax "I don't think you should still like me even if I was killing people, but still, thank you!!"
     show emma colonthree blush
     ax "Anyways, we should both probably get going. I'll see you around?"
-    show emma star eyed
+    show emma stareyed
     em "Yep!!! Buh-bye~"
 return
 
