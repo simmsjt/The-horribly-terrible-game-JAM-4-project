@@ -46,6 +46,7 @@ image emma colonthree = "emma/emmacolonthree.png"
 image emma colonthree blush = "emma/emmacolonthreeblush.png"
 image emma arms together = "emma/emmahandsclasped.png"
 image emma browraise2 = "emma/emmabrowraise2.png"
+image emma crazy = "emma/emmacrazy.png"
 
 #Alex Sprites
 image alex neutral = "alex/alexneutral.png"
@@ -72,9 +73,15 @@ image overlay elizaaurafarming = "bg/elizaaurafarming.png"
 image overlay elizatable = "bg/table.png"
 image overlay emptyclassroom = "bg/emptyclassroom.png"
 # ending cgs
-image overlay ending1 = "images/methlord.png"
-image overlay ending2 = "images/zodiac.png"
-image overlay ending3 = "images/true.png"
+image overlay ending1 = "cg/methlord.png"
+image overlay ending2 = "cg/zodiac.png"
+image overlay ending3 = "cg/true.png"
+
+#flags
+default persistent.ending_one_reached = False
+default persistent.ending_two_reached = False
+default persistent.ending_three_reached = False
+
 
 define config.nvl_paged_rollback = True
 
@@ -669,8 +676,10 @@ label cheat:
     hide emma with easeoutright
 
     show alex blushing at center with easeinleft
-
+    $ persistent.ending_one_reached = True
+    $ renpy.save_persistent()
     alexinternal "...Guess things could be worse?" # you can see him blushing a bit
+return
 
 label confessed_to_katie:
 
@@ -703,7 +712,7 @@ label confessed_to_katie:
     menu:
         "double down":
             pass
-        "console her":
+        "console her" if (persistent.ending_one_reached and persistent.ending_two_reached):
             jump route_3
 
     ez "ok i am sorry." 
@@ -1147,7 +1156,8 @@ label confessed_to_katie:
     em "You saw all the love letters in your locker, half the girls in our grade would date you in a heartbeat. So um... I guess I'm just curious as to why you'd pick me specifically?"
     show alex neutral
     ax "Well I mean. I don't know..."
-
+    $ persistent.ending_two_reached = True
+    $ renpy.save_persistent()
     ax "They don't really want to date me. They want to date the zodiac killer. And I don't really feel like I could be a good zodiac killer."
     show emma happy
     em "Well I like you, serial murderer or not!!!"
@@ -1187,13 +1197,14 @@ label route_3:
 
     show eliza happy at left with dissolve
 
-    ez "you are basically describing to me the same process in which a frog lets itself get boiled to death. as if it is somehow desireable. so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which might sound harsh. but i meant it with Love"
+    ez "you are basically describing to me the same process in which a frog lets itself get boiled to death. as if it is somehow desireable." 
+    ez "so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which might sound harsh. but i meant it with Love"
 
     hide emma browraise with dissolve 
 
     show emma colonthree at right with dissolve
 
-    em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on by myself!!"
+    em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death all by myself!!"
 
     hide eliza happy with dissolve
 
@@ -1304,7 +1315,7 @@ label route_3:
     n "ok. i am now off the phone with Ms GoodyTwoShoes representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
 
     n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. because. call me a strange orange lizard with fire on its tail the way i am a \"Charm Master\""
-
+    nvl clear
     n "you know, i actually almost feel Bad for tricking her into thinking another girl stole her crush. and then abusing her trust in me. in order try to ruin someone elses life. for my own selfish ends. i am just about this close to feeling bad over it. but as they say, \"Close\" only counts in horseshoes and hand grenades. the sorts of things i stay Far away from"
 
     # end scene
@@ -1363,7 +1374,7 @@ label route_3:
 
     hide emma stareyed with dissolve
 
-    show emma arms together at right with dissolve
+    show emma crazy at right with dissolve
     
     em "I wanna BURY him!!!"
 
@@ -1374,8 +1385,6 @@ label route_3:
     ez "uh huh"
 
     ez "what exactly do you mean by that"
-
-    hide emma arms together with dissolve
 
     show emma tongue at right with dissolve
 
@@ -1536,6 +1545,8 @@ label route_3:
 
     ez "hello. you mentioned something about an idea that would, \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me"
 
+    show emma crazy 
+
     em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
 
     hide eliza happy with dissolve
@@ -1545,8 +1556,6 @@ label route_3:
     ez "um"
 
     ez "are you serious. because that sounds" 
-
-    hide emma stareyed with dissolve
 
     show emma crying at right with dissolve
 
@@ -1586,7 +1595,8 @@ label route_3:
 
     em "You think so????? T_T"
 
-    ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things about myseelf. about how i feel about you, and, well, about us. this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
+    ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things about myseelf. about how i feel about you, and, well, about us."
+    ez "this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
 
     show emma browraise
 
