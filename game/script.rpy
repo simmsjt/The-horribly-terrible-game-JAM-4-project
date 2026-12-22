@@ -8,7 +8,7 @@ define n = Character(None, kind=nvl)
 define ez = Character("Eliza", color="#c8c8ff",cb_name="Eliza", callback=text_sounds)
 define em = Character("Emma", color="#c8c8ff",cb_name="Emma",callback=text_sounds)
 define ax = Character("Alex", color="#c8c8ff",cb_name="Alex",callback=text_sounds)
-define alexinternal = Character("Alex", color="#c8c8ff",kind=nvl,cb_name="Alex")
+define alexinternal = Character(None, color="#c8c8ff",kind=nvl,cb_name="Alex")
 define d = Character("Doug", color="#c8c8ff",cb_name="Doug",callback=text_sounds)
 define cl = Character("Classmate", color="#c8c8ff",  what_italic=True)
 
@@ -72,10 +72,11 @@ image overlay jailcell = "bg/jailcell.png"
 image overlay elizaaurafarming = "bg/elizaaurafarming.png"
 image overlay elizatable = "bg/table.png"
 image overlay emptyclassroom = "bg/emptyclassroom.png"
+
 # ending cgs
-image overlay ending1 = "cg/methlord.png"
-image overlay ending2 = "cg/zodiac.png"
-image overlay ending3 = "cg/true.png"
+image cg ending1 = "cg/methlord.png"
+image cg ending2 = "cg/zodiac.png"
+image cg ending3 = "cg/true.png"
 
 #flags
 default persistent.ending_one_reached = False
@@ -233,10 +234,13 @@ label start:
     n "nononononono"
     n "anyone but-"
 
-    show emma stareyed
-    show eliza confused
-    with dissolve
+    show alex neutral at center with dissolve
+    hide alex neutral at center with dissolve
 
+    show emma stareyed at right
+    show eliza confused at left
+    with dissolve
+    nvl clear
     em "LIZA LIZA LIZAAAAA OMG OMG OMGGG!!!"
 
     ez "   "
@@ -282,7 +286,7 @@ label start:
 
     nvl clear
 
-    
+ 
 
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
@@ -291,6 +295,7 @@ label start:
     n "he will never get hired by any job ever, no woman will ever speak to him again, his life will be completely over. he will be out on the street, selling sardines from a cup for the rest of his life, and i will gleefully count the days until i get to join the groups of passerbys waiting in line to spit on him"
     
     hide alex
+label firstchoice:  
     show eliza happy at left 
     show emma confused at right
     with dissolve
@@ -344,6 +349,8 @@ label cheat:
 
     n "it really is just too damn easy"
 
+    hide eliza with dissolve
+
     nvl clear
 
     #end scene
@@ -351,8 +358,6 @@ label cheat:
     #a bit later
 
     #eliza is sitting alone at the lunch table
-
-    #hide eliza with dissolve commenting this out cuz maybe its important idk
 
     show overlay cafeteria with fade
 
@@ -376,6 +381,8 @@ label cheat:
     n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but it makes itself a Welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? i think not"
 
     n "nothing left to do but monitor the situation..."
+    hide eliza with dissolve
+    nvl clear
 
     # end scene
     
@@ -386,7 +393,6 @@ label cheat:
     with dissolve
 
     em "LIZA!!!!!"
-    nvl clear
 
     ez "good evening, emma"
 
@@ -570,9 +576,11 @@ label cheat:
 
     # suddenly, emma sneaks up next to his cell
 
-    show overlay jailcell with Fade(4.5, 0.4, 1)
+    show overlay jailcell with Fade(4, 0.4, 1)
 
-    show alex neutral at center
+    hide alex
+
+    show alex neutral at center with dissolve
 
     ax "..."
 
@@ -637,8 +645,17 @@ label cheat:
     show alex blushing at center with easeinleft
     $ persistent.ending_one_reached = True
     $ renpy.save_persistent()
-    n "...Guess things could be worse?" # you can see him blushing a bit
+    alexinternal "...Guess things could be worse?" # you can see him blushing a bit
     nvl clear
+    scene cg ending1 with dissolve
+    $ renpy.pause()
+    menu:
+        "Main Menu":
+            return
+        "Choose a different path":
+            scene bg notebook
+            show overlay hallway
+            jump firstchoice
 return
 
 label confessed_to_katie:
@@ -657,7 +674,10 @@ label confessed_to_katie:
 
     ez "i don't know. she probably started puking everywhere and dialing 9/11. hopefully they got there in time"
 
-    show emma sad
+label secondchoice:
+    show emma sad at right
+    show eliza neutral at left
+    
 
     em "Huh??? Be serious!!"
 
@@ -678,7 +698,7 @@ label confessed_to_katie:
     ez "ok i am sorry." 
     
     ez "i think you will be ok though because love is just like Chemicals and emotions and other things that are fake and we wouldnt think about anymore if we held value as a species and also sorry i know youre not gonna wanna hear it but he just really sucks anyways im telling you you dodged a bullet"
-
+    show emma tongue
     em "You. Are. IMPOSSIBLE!! I'm leaving!"
 
     ez "ok. goodbye"
@@ -1127,6 +1147,23 @@ label confessed_to_katie:
     ax "Anyways, we should both probably get going. I'll see you around?"
     show emma stareyed
     em "Yep!!! Buh-bye~"
+
+    nvl clear
+    scene cg ending2 with dissolve
+    $ renpy.pause()
+    menu:
+        "Main Menu":
+            return
+        "Choose a different path":
+            if (persistent.ending_one_reached and persistent.ending_two_reached):
+                scene bg notebook
+                show overlay hallway
+                jump secondchoice
+
+            else:
+                scene bg notebook
+                show overlay hallway
+                jump firstchoice
 return
 
 label route_3:
@@ -1995,4 +2032,9 @@ label route_3:
 
     em "Seeya!!!!<3"
 
+    nvl clear
+    scene cg ending3 with dissolve
+    $ renpy.pause()
+
+    return
     # SUPER ANIME RUMOR SIMULATOR: TRUE END
