@@ -1447,7 +1447,9 @@ label route_3:
 
     ez "toodles"
 
-    hide eliza with dissolve
+    hide eliza 
+    window hide
+    with dissolve
 
     n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
@@ -1466,10 +1468,10 @@ label route_3:
     n "also something happened to me when she was talking about how awesome i am. inside my Stomach. i have never felt it before, and i did not like it. i assume there are Pills i can take so that that does not happen again"
 
     nvl clear
+    window hide
 
     # end scene
 
-    hide overlay classroom with fade
     show overlay cafeteria with fade
 
     show emma stareyed at right with dissolve
@@ -1507,13 +1509,16 @@ label route_3:
     hide emma
     hide eliza
     with dissolve
+    window hide
+    hide overlay with dissolve
+    show overlay emptyclassroom with dissolve
 
     show emma colonthree at right
+    show eliza pensive at left
+    with dissolve
 
     em "Ok!!! So what's our plan!! >:3c"
-
-    show eliza pensive at left
-
+    
     ez "um"
 
     show eliza neutral
@@ -1669,7 +1674,7 @@ label route_3:
 
     em "Of course I am!!! That little four eyed fucker? What are you trying to say??"
 
-    ez "pensive"
+    show eliza pensive
 
     ez "well"
 
@@ -1727,7 +1732,7 @@ label route_3:
 
     show eliza pensive
 
-    play music "audio/peanutbutterIntense.ogg" fadeout 1.0 fadein 1.0
+    play music "audio/peanutbutterConfession.ogg" fadeout 1.0 fadein 1.0
 
     ez "i guess..."
 
@@ -1882,24 +1887,32 @@ label route_3:
     em "Silly..."
 
     hide emma
-    hide eliza 
+    hide eliza
+    hide overlay 
     with dissolve
 
     scene cg dreamcometrue with dissolve
 
-    ez "   "
+    $ renpy.pause()
 
-    ez "um. emma"
+    ez "um.. emma"
 
     em "Yeah?"
 
     ez "i love you"
 
-    show emma colonthree blush at right with dissolve
+    window hide
+    $ renpy.pause()
+
+    scene bg notebook 
+    show overlay emptyclassroom
+    with dissolve
+
+    show emma colonthree blush at right
+    show eliza blush at left
+    with dissolve
 
     em "DAWWWW!! I love you too, Liza!"
-
-    show eliza blush at left with dissolve
 
     ez "that feels"
 
@@ -1947,7 +1960,9 @@ label route_3:
 
     ez "yes"
 
-    # bell rings sfx
+    play sound "audio/schoolbell.wav"
+    while renpy.music.is_playing(channel="sound"):
+       $ renpy.pause(0.1)
     
     show emma happy
 
@@ -1965,6 +1980,8 @@ label route_3:
 
     scene cg kissing with dissolve
     em "Seeya!!!!<3"
+
+    $ renpy.pause(0.5)
 
     nvl clear
     scene cg ending3 with dissolve
