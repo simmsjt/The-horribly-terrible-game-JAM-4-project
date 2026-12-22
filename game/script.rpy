@@ -1055,7 +1055,7 @@ label confessed_to_katie:
 
     ax "Could we maybe talk? Um... alone? If that's not too weird or anything."
 
-    show emma colonthree
+    show emma colonthree blush
 
     em "OF COURSE!!!"
 
@@ -1188,11 +1188,9 @@ label route_3:
 
     hide emma browraise with dissolve 
 
-    show emma crying at right with dissolve
+    show emma colonthree at right with dissolve
 
     em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on by myself!!"
-
-    # ctrl f here
 
     hide eliza happy with dissolve
 
@@ -1339,8 +1337,6 @@ label route_3:
     hide emma confused with dissolve
 
     show emma pursed at center with dissolve
-
-    # ctrl f here
 
     em "What??? EW!! No! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
 
@@ -1537,7 +1533,7 @@ label route_3:
 
     ez "hello. you mentioned something about an idea that would, \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me"
 
-    em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" # ctrl f here
+    em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
 
     hide eliza happy with dissolve
 
@@ -1569,37 +1565,59 @@ label route_3:
 
     hide emma crying with dissolve
 
-    show emma arms together at right with dissolve
+    hide eliza happy with dissolve
 
-    em "Ok!!!!!"
-
-    # end scene
-
-    # NOTE im leaving this blank for now, will most likely come back to it to add the yuri sprites and stuff. but this can *technically* work with just the cg so priority wise im just gonna flesh out the other arcs first
-
-    # emma follows eliza to an empty classroom
-
-    # a cg of them kneeling on the floor together would be good.
+    show emma colonthree at right with dissolve
 
     em "Ok!!! So what's our plan!! >:3c"
 
-    ez "um. im sorry. i dont want to plant a gun anywhere. that is a really bad idea that you should not do under any circumstances"
+    show eliza pensive at left with dissolve
+
+    ez "um"
+
+    show eliza neutral
+    
+    ez "im sorry. i dont want to plant a gun anywhere. that is a really bad idea that you should not do under any circumstances"
+
+    show emma sad
 
     em "You think so????? T_T"
 
     ez "yes. but do not be sad. also. the reason i brought you here all alone. was so that i could confess some Stuff to you. ive realized some things about myseelf. about how i feel about you, and, well, about us. this is very hard for me to say. it may change how you see me, or Permanently alter our friendship. but i have to be honest, to myself and to you"
 
+    show emma browraise
+
     em "...Wuhhh?"
 
-    ez "the truth is. from the moment you first spoke to me"
+    show eliza blushing mouth closed
+
+    show emma pursed
+
+    ez "the truth is..."
+
+    show eliza blushing mouthopen
+    
+    ez "from the very first moment you spoke to me"
+
+    show eliza pensive
     
     ez "i have been Manipulating you"
 
+    show emma browraise
+
     em "What???? How?"
 
-    ez "in every way. im sorry. but our friendship. its all been fake. this entire time"
+    ez "in every way. im sorry. but our friendship. this whole time"
+
+    show eliza neutral
+    
+    ez "its all been fake"
+
+    show emma sad
 
     em "I don't understand... What do you mean fake??"
+
+    show eliza pensive
 
     ez "do you know why i helped you out with homework for the first time"
 
@@ -1609,9 +1627,15 @@ label route_3:
 
     em "No."
 
-    ez "it was to see if you would keep on helping me if i did. i didnt even think twice about your value as a person to me. so i am sorry"
+    show eliza neutral
+
+    ez "it was to see if you would keep on helping me if i did. i didnt even think twice about you as a person, because it was never about you to begin with. so i am sorry"
+
+    show emma browraise
 
     em "That..."
+
+    show emma pursed
 
     em "What?... That doesn't make even a little sense."
 
@@ -1619,33 +1643,71 @@ label route_3:
 
     ez "how"
 
+    show emma browraise
+
     em "We were both helping eachother. It was a mutual thing."
+
+    show eliza pensive
 
     ez "mutual for you, but, and im sorry again, not for me"
 
+    show emma colonthree
+
     em "That's not how something being mutual works!!"
 
-    ez "ok. but still. that is truly how i was thinking about it at the time. atleast. and also, i think maybe i am a bad influence on you"
+    ez "ok. you have a point. but still. that is truly how i was thinking about it at the time. atleast" 
+    
+    ez "and also, i think maybe i am a bad influence on you"
+
+    show emma sad
 
     em "Why?"
+
+    show eliza neutral
 
     ez "because you were such a good little girl only a few days ago, and then i convince you to do this and to do that. and now all of a sudden youve brought a gun to school"
 
     em "..."
 
+    show emma tongue
+
     em "Ok, yeah... I don't really know what I was thinking there."
 
-    em "But um... Do you not like it?"
+    show emma sad
+
+    em "But um...
+    
+    em "Do you not like it?"
 
     em "The new me?"
 
-    ez "what new you"
+    show eliza neutral
+
+    ez "the new you?"
 
     em "Umm."
 
-    em "I'm not afraid to swear now, I'm not afraid to do crazy shit, I'm not worried about trampling over other people anymore. I thought you would... Be proud?"
+    show emma tongue
+
+    em "I dunno"
+
+    show emma idk
+
+    em "I'm not afraid to swear now, I'm not afraid to do crazy shit, I'm not worried about trampling over other people anymore." 
+
+    show emma sad
+    
+    em "I figured you would..." 
+
+    show emma pursed
+    
+    em "Be proud?"
+
+    show eliza pensive
 
     ez "..."
+
+    show eliza neutral
 
     ez "i dont want you to try to impress me, and i dont care if you swear or not. or anything like that"
 
