@@ -1676,7 +1676,7 @@ label route_3:
 
     show emma sad
 
-    em "But um...
+    em "But um..."
     
     em "Do you not like it?"
 
@@ -1772,13 +1772,13 @@ label route_3:
 
     ez "i think maybe i hated him because i was just tired of hearing you talk about him all the time. and i felt like if you ended up getting with him. you would probably just end up forgetting about me"
 
-    emma sad
+    show emma sad
 
     em "I would never do that!"
 
     ez "ok"
 
-    show elize neutral
+    show eliza neutral
 
     ez "thank you"
 
@@ -1880,7 +1880,7 @@ label route_3:
 
     show eliza pensive
 
-    ez "i dont want to feel like a manipulator or a bad guy or get angry or look down on anyone. and i dont want to feel like a different species than everyone else. 
+    ez "i dont want to feel like a manipulator or a bad guy or get angry or look down on anyone. and i dont want to feel like a different species than everyone else."
     
     ez "do you understand? it really hurts"
 
@@ -1942,7 +1942,7 @@ label route_3:
 
     hide emma with dissolve
     
-    hize eliza with dissolve
+    hide eliza with dissolve
 
     # emma wipes her tears, insert cg
 
