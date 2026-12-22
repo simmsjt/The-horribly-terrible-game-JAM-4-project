@@ -1191,144 +1191,103 @@ label route_3:
 
     show overlay hallway with fade
 
-    show eliza neutral at left with dissolve
-
-    show emma crying at right with dissolve
+    show eliza neutral at left
+    show emma crying at right 
+    with dissolve
 
     ez "ok. i am sorry. i am not particularly used to people coming to me with their Feelings nor do i quite understand what those exactly are to begin with. can you please explain to me whats Going on with you"
 
-    hide emma crying with dissolve
-    
-    show emma tongue at right with dissolve
+    show emma tongue
 
     em "Wellll, I mean, I don't really know what I'm supposed to explain... Have you ever like, liked someone?"
 
     ez "no. why on earth would i ever do that"
 
-    hide emma tongue with dissolve
-
-    show emma browraise at right with dissolve
+    show emma browraise
 
     em "No one chooses to fall in love! It just kinda happens. Sometimes you don't even realize it until you're already in deep :p"
 
-    hide eliza neutral with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy
 
     ez "you are basically describing to me the same process in which a frog lets itself get boiled to death. as if it is somehow desireable." 
     ez "so if you want advice from me, i would just say to perhaps think about that. or just find yourself another male to boil to death with. which might sound harsh. but i meant it with Love"
 
-    hide emma browraise with dissolve 
-
-    show emma colonthree at right with dissolve
+    show emma colonthree
 
     em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death all by myself!!"
 
-    hide eliza happy with dissolve
-
-    show eliza nefarious at left with dissolve
+    show eliza nefarious
 
     ez "now now. that will not be necessary. because actually. i have just now thought of a solution"
 
-    hide emma crying with dissolve
-
-    show emma pursed at right with dissolve
+    show emma pursed 
 
     em "Oh??"
 
-    hide eliza nefarious with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy
 
     ez "there is an old saying. and its opposite. that goes, \"if you cant join them, beat them.\" do you See where im going with this?"
 
-    hide emma pursed with dissolve
-
-    show emma tongue at right with dissolve
+    show emma tongue
 
     em "Not really :p"
 
-    hide eliza happy with dissolve
-
-    show eliza nefarious at left with dissolve
+    show eliza nefarious
 
     ez "cold. hard. revenge."
 
-    hide eliza nefarious with dissolve
+    show eliza happy
 
-    hide emma tongue with dissolve
-
-    show eliza happy at left with dissolve
-
-    show emma browraise at right with dissolve
+    show emma browraise
 
     em "Hmmmmmm... I dunno!!!"
 
     em "I'm not really that type of girl... Plus, technically, he didn't even do me wrong :p"
 
-    hide eliza happy with dissolve
-
-    show eliza smug silent at left with dissolve 
+    show eliza smug silent at left
 
     ez "or did he"
 
-    hide emma browraise with dissolve
-
-    show emma pursed at right with dissolve
+    show emma pursed at right
 
     em "Did he?"
 
-    hide eliza smug silent with dissolve
-
-    show eliza smug talking at left with dissolve
+    show eliza smug talking at left
 
     ez "think about it, emma. you have what is probably the Least subtle crush anyone has ever had on another human being. and as we all know, romantic queues dont Usually go over guys heads. so he knows very well you were into him. but still went for another girl"
 
-    hide emma pursed with dissolve
 
-    show emma sad at right with dissolve
+    show emma sad at right
 
     em "I guess... Isn't that his right though? It's not like he wanted to hurt my feelings."
 
-    hide eliza smug talking with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy at left 
 
     ez "or did he"
 
-    hide emma sad with dissolve
-
-    show emma crying at right with dissolve
+    show emma crying at right
 
     em "Did he???"
 
-    hide eliza happy with dissolve
-
-    show eliza neutral at left with dissolve
+    show eliza neutral at left
 
     ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100\% Did happen and you should take it very personally. as if he came up to you punched you in the face"
 
-    hide emma crying with dissolve
-
-    show emma tongue at right with dissolve
+    show emma tongue at right 
 
     em "That is kinda what it feels like, y'know, in my heart. Alright, well, I'm not sure I completely follow you. But I guess maybe we could do something small and harmless." 
 
-    hide emma tongue with dissolve
-
-    show emma arms together at right with dissolve
+    show emma arms together at right
     
     em "Just to help me cheer up >:3c"
-
-    hide eliza neutral with dissolve
     
-    show eliza smug silent at left with dissolve
+    show eliza smug silent at left 
 
     ez "splendid. i already have something in mind"
 
-    hide emma arms together with dissolve
-
-    hide eliza smug silent with dissolve
+    hide emma arms together
+    hide eliza smug silent 
+    with dissolve
 
     n "ok. i am now off the phone with Ms GoodyTwoShoes representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
 
@@ -1349,10 +1308,8 @@ label route_3:
     ez "proceed"
 
     hide eliza neutral with dissolve
-
-    hide emma stareyed with dissolve
     
-    show emma confused more at center with dissolve
+    show emma confused more at center with move
 
     em "Hey, did you hear about that whole Alex and Katie thing??"
 
@@ -1366,17 +1323,13 @@ label route_3:
 
     cl "...Aren't you like, super into him or something?"
 
-    hide emma confused with dissolve
-
-    show emma pursed at center with dissolve
+    show emma pursed at center
 
     em "What??? EW!! No! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
 
     cl "If you say so."
 
-    hide emma pursed with dissolve
-
-    show emma stareyed at right with dissolve
+    show emma stareyed at right with move
 
     em "PSSST!! Liza, how'd I do??"
 
@@ -1384,97 +1337,69 @@ label route_3:
 
     ez "you did well my pupil but we still have a long road ahead of us. how shall we expand on our campaign of deception. we could say that perhaps he still watches childish cartoons for Babies. or to build on that idea. perhaps he even still wears diapers"
 
-    hide emma stareyed with dissolve
-
-    show emma browraise at right with dissolve
+    show emma browraise at right
 
     em "Huh?? Those sound boring!"
 
-    hide emma stareyed with dissolve
-
-    show emma crazy at right with dissolve
+    show emma crazy at right
     
     em "I wanna BURY him!!!"
 
-    hide eliza happy with dissolve
-
-    show eliza confused at left with dissolve
+    show eliza confused at left
 
     ez "uh huh"
 
     ez "what exactly do you mean by that"
 
-    show emma tongue at right with dissolve
+    show emma tongue at right
 
     em "Honestly, I'm just embarassed I was ever into him to begin with!!! I mean look at him! I'm way out of his league!! I have no idea what the hell I was thinking!" 
-    
-    hide emma tongue with dissolve
 
-    show emma stareyed at right with dissolve
+    show emma stareyed at right
 
     em "Lets go for something REALLY bad!!!"
-
-    hide eliza confused with dissolve
     
-    show eliza neutral at left with dissolve
+    show eliza neutral at left
 
     ez "well yes this is basically exactly what i was trying to explain to you"
 
-    hide eliza neutral with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy at left
 
     ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was making me Very frustrated"
 
-    hide eliza happy with dissolve
-
-    show eliza smug talking at left with dissolve
+    show eliza smug talking at left
 
     ez "and just like dog poop, he is about to get absolutely Smeared. as we ruin his good name"
 
-    hide emma stareyed with dissolve
-
-    show emma pursed at right with dissolve
+    show emma pursed at right
 
     em "Ew."
 
-    hide eliza smug talking with dissolve
-
-    show eliza pensive at left with dissolve
+    show eliza pensive at left 
 
     ez "sorry. that was actually a very regrettable thing to say"
 
-    hide emma pursed with dissolve
-
-    show emma happy at right with dissolve
+    show emma happy at right
 
     em "I don't actually care, it was funny! You're really funny, Eliza." 
     
     em "Y'know I feel bad for never telling you. But you're a super cool girl! and I've always thought so."
 
-    hide eliza pensive with dissolve
-
-    show eliza confused at left with dissolve
+    show eliza confused
 
     ez "huh"
 
-    hide emma happy with dissolve
-
-    show emma stareyed at right with dissolve
+    show emma stareyed
 
     em "Like, you're just so sure about everything. You never let anything dumb get you down, not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
 
-    hide eliza confused with dissolve
-
-    show eliza pensive at left with dissolve
+    show eliza pensive
 
     ez "i am not exactly sure how to respond to that"
 
     ez "also. it is sort of Odd hearing you swear"
 
-    hide emma stareyed with dissolve
-
-    show emma sad at right with dissolve
+    show emma sad
 
     em "Oh!!! Is it bad??"
 
@@ -1484,53 +1409,39 @@ label route_3:
 
     ez "i mean i guess i dont understand exactly what youre asking me but no it doesnt bother me. it is just surprising. is all"
 
-    hide emma sad with dissolve
-
-    show emma arms together at right with dissolve
+    show emma arms together
 
     em "Fuckshit bitch dicks piss!!!"
 
-    hide eliza pensive with dissolve
-
-    show eliza neutral at left with dissolve
+    show eliza neutral at left
 
     ez "ok. please never do that again"
 
-    hide emma arms together with dissolve
-
-    show emma sad at right with dissolve
+    show emma sad
 
     em "Uhmm... Understood!!"
 
-    hide emma sad with dissolve
-
-    show emma happy at right with dissolve
+    show emma happy at right
 
     em "Anyways, I guess we should probably get going now."
 
-    hide emma happy with dissolve
-
-    show emma arms together at right with dissolve
+    show emma arms together
 
     em "Next time I see you, I'll have thought up something that'll *blow you away!*"
 
-    hide eliza neutral with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy at left 
 
     ez "ok. i am looking forward to it"
 
-    hide emma arms together with dissolve
-
-    show emma happy at right with dissolve
+    show emma happy
 
     em "Byebye!!"
 
-    hide emma happy with dissolve
+    hide emma with dissolve
 
     ez "toodles"
 
-    hide eliza happy with dissolve
+    hide eliza with dissolve
 
     n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
@@ -1567,41 +1478,35 @@ label route_3:
 
     em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
 
-    hide eliza happy with dissolve
-
-    show eliza confused at left with dissolve
+    show eliza confused at left
 
     ez "um"
 
     ez "are you serious. because that sounds" 
 
-    show emma crying at right with dissolve
+    show emma crying
 
     em "It sounds what??? Do you think I shouldn't?????"
 
     ez "er"
 
-    hide eliza confused with dissolve
-
-    show eliza neutral at left with dissolve
+    show eliza neutral
 
     ez "no"
 
-    hide eliza neutral with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy
 
     ez "that is perhaps the Best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it before we proceed. can you follow me somewhere? we need to talk Strategy"
 
-    hide emma crying with dissolve
+    hide emma
+    hide eliza
+    with dissolve
 
-    hide eliza happy with dissolve
-
-    show emma colonthree at right with dissolve
+    show emma colonthree at right
 
     em "Ok!!! So what's our plan!! >:3c"
 
-    show eliza pensive at left with dissolve
+    show eliza pensive at left
 
     ez "um"
 
@@ -1968,9 +1873,9 @@ label route_3:
 
     em "Silly..."
 
-    hide emma with dissolve
-    
-    hide eliza with dissolve
+    hide emma
+    hide eliza 
+    with dissolve
 
     # emma wipes her tears, insert cg
 
@@ -2035,6 +1940,7 @@ label route_3:
     ez "yes"
 
     # bell rings sfx
+    
 
     show emma happy
 
@@ -2046,8 +1952,9 @@ label route_3:
 
     em "Oh! Before I leave-"
 
-    hide emma with dissolve
-    hide eliza with dissolve
+    hide emma
+    hide eliza 
+    with dissolve
 
     # emma kisses eliza, insert cg
 
