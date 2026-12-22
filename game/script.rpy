@@ -83,6 +83,11 @@ default persistent.ending_one_reached = False
 default persistent.ending_two_reached = False
 default persistent.ending_three_reached = False
 
+#sfx
+#FX silly girls.wav by v0idation -- https://freesound.org/s/220149/ -- License: Creative Commons 0
+
+
+
 
 define config.nvl_paged_rollback = True
 
@@ -381,7 +386,9 @@ label cheat:
     n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but it makes itself a Welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? i think not"
 
     n "nothing left to do but monitor the situation..."
-    hide eliza with dissolve
+    hide eliza 
+    window hide 
+    with dissolve
     nvl clear
 
     # end scene
@@ -744,9 +751,9 @@ label secondchoice:
 
     em "Poor??? UGGGHHH! What I'd give to be as \"\"\"poor\"\"\" as she is :p"
 
-    hide emma with dissolve
-
-    hide eliza with dissolve
+    hide emma
+    hide eliza 
+    with dissolve
 
     n "even when the universe conspires to Ruin my entire life for no reason, just as often the stars align to shield me from harm like a guardian angel. my divine protectors have now arranged for me the perfect coincidence. am i Supposed to thank them? as if i ever needed them to bail me out"
 
@@ -754,7 +761,7 @@ label secondchoice:
 
     # end scene
 
-    show overlay emptyclassroom
+    show overlay emptyclassroom with dissolve
 
     n "it seems my little problem will take care of itself from here. now all thats left to do is plan out my next offensive. with many textbooks. and Flash Cards. it has been dubbed operation \"Dont Also Lose On The Finals\" and its poised to be potentially one of the Deadliest events in human history"
 
@@ -762,19 +769,21 @@ label secondchoice:
 
     # alex comes in
 
+    show eliza pensive at left with dissolve
+
     show alex tongue at right with easeinright
 
-    show eliza pensive at left
 
     n "...perhaps besides what im about to do right now. Forgive me"
 
-    show overlay elizaaurafarming with fade
-
+    hide eliza # eliza gets a cg here
+    hide alex 
+    with dissolve
+    window hide dissolve
     nvl clear
 
-    hide eliza # eliza gets a cg here
-
-    hide alex with dissolve
+    show overlay elizaaurafarming with fade
+    
 
     ez "greetings, alex"
 
@@ -818,7 +827,8 @@ label secondchoice:
 
     ax "Ok, well. I mean it sucks that people believe fake embarassing stuff about me now. But I think you're kind of overblowing it. I mean I'll live, its not like it's the end of the world or anything."
 
-    ez "it is. for you. it is so embarassing that it is hilarious that you have failed to figure that out. i have not quite cracked the case on how to laugh properly yet. because i have been too busy. but if i had, you would see that i am just absolutely dying right now. your future has been. \"put in a pack.\" as the cool kids might say."
+    ez "it is. for you. it is so embarassing that it is hilarious that you have failed to figure that out. i have not quite cracked the case on how to laugh properly yet."
+    ez "because i have been too busy. but if i had, you would see that i am just absolutely dying right now. your future has been. \"put in a pack.\" as the cool kids might say."
 
     show alex indignant
 
@@ -917,10 +927,11 @@ label secondchoice:
     ez "sorry. but you will have to ask me again later. which you should. because i am telling you, i am really your last chance at survival here"
 
     ax "Ok, cool, whatever that means. Good talk, byebye now."
-
+    hide alex
+    window hide 
+    with dissolve
     # end scene
-    hide alex with dissolve
-    
+ 
     nvl clear
     show overlay cafeteria with fade
 
@@ -943,7 +954,7 @@ label secondchoice:
     n "and all i have to do now is accelerate his demise"
     nvl clear
     
-    show overlay elizatable
+    show overlay elizatable with fade
 
     ez "ATTENTION!! if you care about bringing justice for katie and her family, then i suggest you listen closely"
 
@@ -964,11 +975,17 @@ label secondchoice:
     ez "as the Zodiac Killer. now why do i say that? becau-"
 
     # sfx of fangirl shrieks NOTE
+    
+    nvl clear
+    show overlay cafeteria with fade
+    show eliza confused at left with easeinleft
+    ez "...."
 
-    ez " "
+    play sound "audio/screams.wav"
+    while renpy.music.is_playing(channel="sound"):
+        $ renpy.pause(0.1)
 
-    show eliza confused at left with move
-
+    
     ez "what is happening exactly"
 
     # emma comes up to her
@@ -1024,8 +1041,10 @@ label secondchoice:
     em "SEEYA!!!~"
     hide emma with easeoutright
     # end scene
-    hide eliza with dissolve
-    show overlay hallway
+    hide eliza 
+    window hide
+    with dissolve
+    show overlay hallway with fade
     
     nvl clear
     n "*alex opens his locker to find it stuffed with love letters*"
@@ -1040,7 +1059,7 @@ label secondchoice:
     ax "Oh! Hey, uh, Emma!"
 
     show alex at left with move
-    show emma at right with easeinright
+    show emma pursed at right with easeinright
     show emma arms together 
 
     show alex mouthopen
@@ -1051,8 +1070,10 @@ label secondchoice:
 
     em "OF COURSE!!!"
 
-    hide alex with dissolve
-    hide emma with dissolve
+    hide alex
+    hide emma 
+    with dissolve
+
     show overlay emptyclassroom with fade
     show alex neutral at left
     show emma stareyed at right
