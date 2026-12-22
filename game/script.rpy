@@ -138,11 +138,9 @@ label start:
 
     nvl clear
 
-    hide emma happy with dissolve
-
-    hide eliza smug silent with dissolve
-
-    # these happen one at a time. figuring out how to make them stop at the same time would be rly good
+    hide emma
+    hide eliza
+    with dissolve
 
     show eliza nefarious at center with dissolve
 
@@ -157,10 +155,8 @@ label start:
     n "but enough about that, as far more important things are at hand"
 
     nvl clear
-
-    hide eliza nefarious with dissolve
     
-    show eliza happy at center with dissolve
+    show eliza happy
 
     n "today is the day the midterm results come in, and the fruits of my labor are finally within my grasp"
 
@@ -172,12 +168,9 @@ label start:
 
     n "infact, i think i will do just that. because i am just so sure of myself and would never be Afraid to look at outcomes i possess 100\% steel reinforced confidence in or anything like that"
 
-
     nvl clear
 
-    hide eliza happy with dissolve
-
-    show eliza smug silent at center with dissolve
+    show eliza smug silent 
 
     n "thats it!"
 
@@ -191,11 +184,11 @@ label start:
 
     show eliza smug silent at left with move
 
-    show emma confused at right with dissolve
+    show emma confused at right with easeinright
 
     em "Ummm, what are you doing? o_0"
 
-    show eliza smug talking at left with dissolve
+    show eliza smug talking
 
     nvl clear
 
@@ -203,43 +196,35 @@ label start:
 
     ez "basking in my Glory... Do you mind?"
 
-    hide emma confused with dissolve
-
-    show emma happy at right with dissolve
+    show emma happy
 
     em "Your glory? Whaddaya mean? :p"
 
-    hide eliza smug talking with dissolve
-
-    show eliza neutral at left with dissolve
+    show eliza neutral
 
     ez "what do you think"
     
-    hide emma happy with dissolve
-
-    show emma confused more at right with dissolve
+    show emma confused more at right
 
     em "OHH YEAHHHHH!! The midterms!" 
     
-    hide emma confused more with dissolve
+    show emma stareyed
 
-    show emma stareyed at right with dissolve
     em "Wait... OMG!!!! YOU DID GREAT!!?"
 
     ez "yes, im well aware. now may i savor my victory in peace?"
 
     em "YOU GOT SECOND PLACE!!!!"
 
-    hide eliza nuetral
-    show eliza confused at left
+    show eliza confused
 
     ez ""
 
     ez "what"
 
-    hide eliza confused with dissolve
-
-    hide emma stareyed with dissolve
+    hide eliza
+    hide emma
+    with dissolve
 
     n "how..."
     n "all my hard work..."
@@ -248,20 +233,20 @@ label start:
     n "nononononono"
     n "anyone but-"
 
-    show emma stareyed at right with dissolve
+    show emma stareyed
+    show eliza confused
+    with dissolve
 
     em "LIZA LIZA LIZAAAAA OMG OMG OMGGG!!!"
-
-    show eliza confused at left with dissolve
 
     ez "   "
 
     em "LOOKLOOKLOOK LOOK AT HIM DO U SEE HIM????"
     nvl clear
 
-    hide emma stareyed with dissolve
-
-    hide eliza confused with dissolve
+    hide emma
+    hide eliza
+    with dissolve
 
     n "yes."
 
@@ -297,15 +282,18 @@ label start:
 
     nvl clear
 
-    hide alex neutral with dissolve
+    
 
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
     n "and as we all know, hell hath no fury like a woman scorned"
 
     n "he will never get hired by any job ever, no woman will ever speak to him again, his life will be completely over. he will be out on the street, selling sardines from a cup for the rest of his life, and i will gleefully count the days until i get to join the groups of passerbys waiting in line to spit on him"
-
-    show eliza happy at left with dissolve
+    
+    hide alex
+    show eliza happy at left 
+    show emma confused at right
+    with dissolve
 
     ez "oh yeah. howd it slip my mind? did you hear he-"
 
@@ -326,8 +314,6 @@ label cheat:
 
     ez "that was cheat preparation. he was preparing to cheat. right under our Noses"
 
-    hide emma browraise with dissolve
-
     show emma more confused at right with dissolve
 
     em "WHAAAA? Is that really true??"
@@ -340,17 +326,11 @@ label cheat:
 
     em "I guess I'll have to chew on that hahaha!! I gotta dip for now though, sorry! Great job by the way! Never doubted you for a second!!"
 
-    hide eliza smug silent
-
-    hide eliza smug talking with dissolve
-
-    show eliza happy at left with dissolve
+    show eliza happy
 
     ez "farewell"
 
     hide emma with easeoutright
-
-    hide eliza happy with dissolve
 
     n "hook line and sinker. it really is too easy for someone like me. i almost feel bad for him, or atleast i would if he didn't start it. or atleast i would if i was capable of feeling remorse also. after lying through my teeth and eviscerating the prospects of 2 potential lovers, i exit the scene feeling Nothing. because feelings arent exactly something i do"
 
@@ -380,8 +360,6 @@ label cheat:
 
     n "ah, the cafeteria. the classic location for Reconnaissance. that is, for those that still have some sense left in them"
 
-    hide eliza smug silent with dissolve
-
     n "sitting alone at lunch everyday minus the occasional visit from emma might seem \"really sad\" and like im some sort of \"friendless loser\" as some have said. in all actuality, i am actually much closer to a \"really not sad friendless winner.\" because being by myself means being by the de facto smartest Bitch in the school, no holds barred. and thats a very, very powerful ally to have"
 
     n "one perk of this arrangement is that i get to easily listen in on other peoples conversations. so i am basically a spy. which maybe i should put on my resume incase my current career path in LSSGMS (Large Scale Swindling Global Money Scamming) doesnt pan out, like for instance i am too good at it and get bored, and i end up having to work somewhere lame like the cia"
@@ -389,10 +367,10 @@ label cheat:
     n "currently i have extracted a lot of valuable information from people using this method such as \"you are all stupid idiots who have bullcrap conversations about nothing and will go nowhere in life.\" which is a tid i actually found very interesting when i first found out about it" 
     n "today though, it's even more exciting. because now i get to see all the little insects in the school get caught in my web of lies"
     n "for a bit, i listen in intently. and then..."
+    nvl clear
 
     cl "Do you think he's gonna get caught?? I mean cheating on an exam is one thing, but to break in and steal the answer sheet is just wild! I'd never expect a kid like him to do anything like that."
     
-    nvl clear
 
     n "well well well"
     n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but it makes itself a Welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? i think not"
@@ -403,8 +381,9 @@ label cheat:
     
     show overlay hallway with fade
 
-    show eliza happy at left with move
-    show emma happy at right with dissolve
+    show eliza happy at left
+    show emma happy at right 
+    with dissolve
 
     em "LIZA!!!!!"
     nvl clear
@@ -413,14 +392,9 @@ label cheat:
 
     em "Congrats again on placing second!!!"
 
-    hide eliza happy with dissolve
-
-    show eliza neutral at left with dissolve
+    show eliza neutral
 
     ez "i think you mean \"first\" that is assuming were talking about the non cheater ranking and if we are not i think i would like to end this conversation before i get really upset but anyways thank you"
-
-    hide eliza neutral with dissolve
-    hide emma happy with dissolve
 
     n "unbenownst to her, i dont *really* feel thankful at all. but thats just the way emma is. its just too damn easy to pull one over on her." 
     
@@ -428,25 +402,19 @@ label cheat:
 
     nvl clear
 
-    show emma more confused at right with dissolve
+    show emma more confused
 
     em "Ohhh yeah I forgot. It's crazy!!! Can you believe that apparently he BROKE into the school to steal a bunch of stuff??? Guess he just decided to make a stop for the answer sheet as well."
     
     nvl clear
 
-    show eliza neutral at left with dissolve
+    show eliza neutral
     
     ez "i can definitely believe that because he has venom coursing through his veins which i have been trying to explain to you for literally like a year now but whatever i guess you learned your lesson now"
 
-    hide emma more confused with dissolve
-
-    show emma stareyed at right with dissolve
+    show emma stareyed
 
     em "I know right!!! Isn't that cool???"
-
-    hide eliza neutral with dissolve
-
-    show eliza neutral at left with dissolve
 
     ez "what"
 
@@ -454,15 +422,11 @@ label cheat:
 
     ez "stealing is basically the least cool thing there is i would challenge you to name a single thing less cool than stealing. ill wait. they teach you this in school. they teach you this in Kindergarden. do you not remember the song?"
 
-    hide emma stareyed with dissolve
-
-    show emma browraise at right with dissolve
+    show emma browraise
 
     em "Uhhhhh, no? Wouldn't I have been like 5? :p"
 
-    hide eliza neutral with dissolve 
-
-    show eliza pensive at left with dissolve
+    show eliza pensive
 
     ez "wow"
 
@@ -470,25 +434,21 @@ label cheat:
 
     ez "because i cant promise ill be able to protect you when push comes to shove"
 
-    hide eliza pensive
-
-    show eliza neutral at left
+    show eliza neutral
 
     ez "im sorry"
 
-    show emma tongue at right with dissolve
+    show emma tongue
 
     em ":ppp I can handle myself just fine, thank you!"
 
-    hide emma tongue with dissolve
-
-    show emma happy at right with dissolve 
+    show emma happy 
     
     em "Besides, you're making a mountain out of a molehill. I dunno, to me it's just really cool!" 
 
-    hide emma happy with dissolve
-
-    hide eliza neutral with dissolve
+    hide emma happy 
+    hide eliza neutral 
+    with dissolve
 
     show emma arms together at center with dissolve
     
@@ -496,13 +456,11 @@ label cheat:
 
     em  "There's a ton of close calls on the way there, but by just an inch, we manage to snag the shiny diamond! Then, after we've successfully made our great escape, we take off our masks and marvel at our prize. Then, he turns to me, stars in his eyes, and says the perfect words~"
 
-    hide emma arms together with dissolve
-
-    show emma colonthree blush at center with dissolve
+    show emma colonthree blush at center
 
     em "You know... Emma... This may be worth 300 zillion dollars..... But from where im sitting........ The only gem i see is-" 
 
-    show eliza neutral at left
+    show eliza neutral at left with dissolve
 
     ez "nothing about this scenario interests me or means anything to me at all. goodbye"
     # end scene
@@ -524,10 +482,11 @@ label cheat:
 
     # emma enters the classroom
 
-    play music "audio/peanutbutterIntense.ogg" fadein 2.0
+    show eliza smug silent at left
+    show emma happy at right
+    with dissolve
 
-    show eliza smug silent at left with move
-    show emma happy at right with dissolve
+    play music "audio/peanutbutterIntense.ogg" fadeout 1.0 fadein 1.0
 
     em "LIZAAAAAAAAA!!!"
     nvl clear
@@ -575,9 +534,9 @@ label cheat:
 
     show emma browraise
 
-    hide emma with dissolve
-
-    hide eliza with dissolve
+    hide emma
+    hide eliza 
+    with dissolve
 
     # eliza and emma go to see what happened
 
@@ -611,7 +570,7 @@ label cheat:
 
     # suddenly, emma sneaks up next to his cell
 
-    show overlay jailcell with Fade(4, 0.2, 1)
+    show overlay jailcell with Fade(4.5, 0.4, 1)
 
     show alex neutral at center
 
@@ -663,7 +622,7 @@ label cheat:
 
     em "When you get out, take me on a date."
 
-    show alex 
+    show alex neutral blush
 
     ax "What??? Um... Sure! But you really gotta get a move on!!"
 
@@ -674,11 +633,12 @@ label cheat:
     # emma leaves
 
     hide emma with easeoutright
-
+    nvl clear
     show alex blushing at center with easeinleft
     $ persistent.ending_one_reached = True
     $ renpy.save_persistent()
-    alexinternal "...Guess things could be worse?" # you can see him blushing a bit
+    n "...Guess things could be worse?" # you can see him blushing a bit
+    nvl clear
 return
 
 label confessed_to_katie:
