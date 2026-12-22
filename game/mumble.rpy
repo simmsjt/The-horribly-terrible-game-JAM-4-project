@@ -26,17 +26,17 @@ init python:
     import random
 ##############################################################################
 # This function is optional. Only include it if you want automatic pauses between punctuation
-    def typography(what):
-        replacements = [
-                ('. ','. {w=.2}'), # Moderate pause after periods
-                ('? ','? {w=.25}'), # Long pause after question marks
-                ('! ','! {w=.25}'), # Long pause after exclamation marks
-                (', ',', {w=.15}'), # Short pause after commas
-        ]
-        for item in replacements:
-            what = what.replace(item[0],item[1])
-        return what
-    config.say_menu_text_filter = typography # This ensures the text block has the same ID value, even after all the replacements are made
+#    def typography(what):
+#        replacements = [
+#                ('. ','. {w=.2}'), # Moderate pause after periods
+#                ('? ','? {w=.25}'), # Long pause after question marks
+#                ('! ','! {w=.25}'), # Long pause after exclamation marks
+#                (', ',', {w=.15}'), # Short pause after commas
+#        ]
+#        for item in replacements:
+#           what = what.replace(item[0],item[1])
+#        return what
+#    config.say_menu_text_filter = typography # This ensures the text block has the same ID value, even after all the replacements are made
 ##############################################################################
 
 ##############################################################################

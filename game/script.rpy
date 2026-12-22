@@ -24,7 +24,7 @@ image eliza blushing mouth closed = "eliza/elizablushingmouthclosed.png"
 image eliza blushing mouthopen = "eliza/elizablushingmouthopen.png" #made mouthopen one word cuz it was triggering some kind of syntax 
 image eliza flushed = "eliza/elizaflushed.png"
 image eliza nefarious = "eliza/elizanefarious.png"
-image elize pensive = "eliza/elizapensive.png"
+image eliza pensive = "eliza/elizapensive.png"
 image eliza tears = "eliza/elizatears.png"
 
 #Emma Sprites
@@ -406,7 +406,7 @@ label cheat:
     ez "i think you mean \"first\" that is assuming were talking about the non cheater ranking and if we are not i think i would like to end this conversation before i get really upset but anyways thank you"
 
     hide eliza neutral with dissolve
-    hide emmy happy with dissolve
+    hide emma happy with dissolve
 
     n "unbenownst to her, i dont *really* feel thankful at all. but thats just the way emma is. its just too damn easy to pull one over on her." 
     
@@ -1177,7 +1177,7 @@ label route_3:
 
     show eliza neutral at left with dissolve
 
-    ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100% Did happen and you should take it very personally. as if he came up to you punched you in the face"
+    ez "if you ask me, which you should, i think it is Very possible. perhaps even so possible that it 100\% Did happen and you should take it very personally. as if he came up to you punched you in the face"
 
     hide emma crying with dissolve
 
@@ -1404,8 +1404,6 @@ label route_3:
     hide emma happy with dissolve
 
     ez "toodles"
-
-    hide 
 
     n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
