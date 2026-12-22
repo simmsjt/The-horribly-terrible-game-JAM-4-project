@@ -54,6 +54,7 @@ image alex tongue = "alex/alextongueout.png"
 image alex arms up = "alex/alexarmsup.png"
 image alex indignant = "alex/alexindignant.png"
 image alex mouthopen = "alex/alexmouthopen.png"
+image alex neutral blush = "alex/alexneutralblush.png"
 
 #Other Sprites
 #image doug = Placeholder("Doug")
@@ -281,15 +282,11 @@ label start:
 
     hide alex neutral with dissolve
 
-    show eliza smug silent at center with dissolve
-
     n "i will spin a fiction about him so damning and so controversial, that his reputation will be six feet under, and emma will never forgive him"
 
     n "and as we all know, hell hath no fury like a woman scorned"
 
     n "he will never get hired by any job ever, no woman will ever speak to him again, his life will be completely over. he will be out on the street, selling sardines from a cup for the rest of his life, and i will gleefully count the days until i get to join the groups of passerbys waiting in line to spit on him"
-
-    hide eliza smug silent with dissolve
 
     show eliza happy at left with dissolve
 
@@ -502,10 +499,8 @@ label cheat:
 
     show overlay classroom with fade
 
-    show eliza smug silent at center with dissolve
-
     cl "I really can't believe it. I always thought he was just a little nerd. But yeah, like I said. He broke into the school. And stole a bunch of stuff."
-    cl "From the chemistry supplies."
+    cl "From the chemistry room."
     cl "To make drugs."
     
     n "wow. i always knew he had it in him. even though he didnt do it. which again is irrelevant to if its something he probably would do anyways. how does it feel, alex, to have people finally see the Real You"
@@ -514,7 +509,7 @@ label cheat:
 
     play music "audio/peanutbutterIntense.ogg" fadein 2.0
 
-    show eliza at left with move
+    show eliza smug silent at left with move
     show emma happy at right with dissolve
 
     em "LIZAAAAAAAAA!!!"
@@ -524,6 +519,8 @@ label cheat:
     show emma stareyed
 
     em "I KNOW I KNOW!!! HES A METHLORD!!!!!!!!!!!!!!!!!! AAAAAAAAAAAAAAAAAAAA"
+
+    show eliza smug talking
 
     ez "yes. isnt it terrible. to think that him of all people would be up to something so evil. actually isnt that surprising"
 
@@ -535,13 +532,19 @@ label cheat:
 
     ez "any marriage i can think of involving a man who steals school chemistry supplies to cook crystal meth has ended in infidelity, broken families, and many lost lives"
 
-    show emma happy
+    show emma browraise
 
     em "Huh???? How many of those do you know??"
 
+    show eliza neutral
+
     ez "only one. but it was pretty bad"
 
+    show emma colonthree
+
     em "Hmmmm......."
+
+    show emma armstogether
 
     em "AHHHH to hell with it!! The heart wants what it wants!"
 
@@ -553,7 +556,7 @@ label cheat:
 
     show eliza confused
 
-    show emma confused
+    show emma browraise
 
     hide emma with dissolve
 
@@ -600,28 +603,40 @@ label cheat:
     em "PSSSST!!!"
     
     show alex at left with move
-    show emma sad at right with dissolve
+    show emma happy at right with dissolve
     # alex looks over. 
+
+    show alex indignant
 
     ax "Huh??? What are you doing? How did you get in here??"
 
-    show emma stareyed
+    show emma colonthree blush
 
     em "SHHHHH!! I'm here to bust you out!"
 
     ax "Youre shushing louder than I'm whispering! Also what??? You have to get out of here!"
 
-    show emma happy
+    show emma sad
 
-    em "No... I didn't come all the way here for nothing! Come with me, lets make a run for it!!"
+    em "No... I didn't come all the way here for nothing!" 
 
-    ax "Emma, I didn't even do anything. They're not going to find any evidence so I'll probably be out by tomorrow. God... Midterms end and next thing I know a bunch of armed coppers are bringing me to the slammer in the middle of class, talking about \"suspicion of distribution of narcotics\" or something. I've never even seen a can of booze for gods sake!"
+    show emma stareyed
+    
+    em "Come with me, lets make a run for it!!"
+
+    ax "Emma, I didn't even do anything. They're not going to find any evidence, so I'll probably be out by tomorrow. God..." 
+    
+    ax "Midterms end and next thing I know a bunch of armed coppers are bringing me to the slammer in the middle of class, talking about \"suspicion of distribution of narcotics\" or something. I've never even seen a can of booze for gods sake!"
 
     ax "Now again, you should really get out of here before you get in trouble too!!"
+
+    show emma confused
 
     em "Wow! You're really a natural! I almost believed you for a second."
 
     ax "I'm being serious!"
+
+    show emma pursed
 
     em "Oh."
 
@@ -629,9 +644,9 @@ label cheat:
 
     ax "Yeah?"
 
-    em "Once you get out, take me on a date."
+    em "When you get out, take me on a date."
 
-    show alex love
+    show alex 
 
     ax "What??? Um... Sure! But you really gotta get a move on!!"
 
@@ -651,7 +666,7 @@ label confessed_to_katie:
 
     show emma sad at right
 
-    show eliza smug talking at left
+    show eliza neutral at left
 
     em "WHAAAAAAA!!?! You have to be joking!!! T_T"
 
