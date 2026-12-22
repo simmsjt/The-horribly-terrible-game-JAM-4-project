@@ -68,6 +68,10 @@ image overlay jailcell = "bg/jailcell.png"
 image overlay elizaaurafarming = "bg/elizaaurafarming.png"
 image overlay elizatable = "bg/table.png"
 image overlay emptyclassroom = "bg/emptyclassroom.png"
+# ending cgs
+image overlay ending1 = "images/methlord.png"
+image overlay ending2 = "images/zodiac.png"
+image overlay ending3 = "images/true.png"
 
 define config.nvl_paged_rollback = True
 
@@ -1499,6 +1503,8 @@ label route_3:
     hide emma happy with dissolve
 
     ez "toodles"
+
+    hide eliza happy with dissolve
 
     n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
