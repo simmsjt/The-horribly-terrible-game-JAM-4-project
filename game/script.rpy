@@ -255,7 +255,7 @@ label start:
 
     n "everything about him Pisses me the Fuck off"
 
-    n "his hair, his glasses, his face, his glasses again"
+    n "his hair, his glasses, his face, his glasses"
 
     n "he thinks he's hot shit, the \"bees knees,\" if you will"
 
@@ -263,7 +263,7 @@ label start:
 
     n "even just the look on his face. you dont even need to hear him speak, infact, im not sure i ever have" 
     
-    n "you can just tell he thinks hes on another level than everyone else around him, a nuerosis clearly in place to compensate for dehabilitating feelings of inferiority and insecurity"
+    n "you can just tell he thinks hes on another level than everyone else around him, a nuerosis clearly formed in an effort to compensate for dehabilitating feelings of inferiority and insecurity"
 
     n "a textbook case of projection"
 
@@ -291,7 +291,7 @@ label start:
 
     hide eliza smug silent with dissolve
 
-    show eliza happy at center with dissolve
+    show eliza happy at left with dissolve
 
     ez "oh yeah. howd it slip my mind? did you hear he-"
 
@@ -304,16 +304,21 @@ label start:
             jump confessed_to_katie
     
 label cheat:
-    
-    show emma confused
+    show eliza smug silent at left
+
+    show emma browraise at right with dissolve
     
     em "Huh?? But he's been studying in school 24/7?"
 
     ez "that was cheat preparation. he was preparing to cheat. right under our Noses"
 
+    hide emma browraise with dissolve
+
+    show emma more confused at right with dissolve
+
     em "WHAAAA? Is that really true??"
 
-    show emma confused more
+    show eliza smug talking at left with dissolve
 
     ez "yes. do not be fooled by appearances. lest you fall victim to evil conniving manipulators. like for example him"
 
@@ -321,15 +326,23 @@ label cheat:
 
     em "I guess I'll have to chew on that hahaha!! I gotta dip for now though, sorry! Great job by the way! Never doubted you for a second!!"
 
+    hide eliza smug silent
+
+    hide eliza smug talking with dissolve
+
+    show eliza happy at left with dissolve
+
     ez "farewell"
 
     hide emma with easeoutright
 
-    show eliza smug silent
+    hide eliza happy with dissolve
 
     n "hook line and sinker. it really is too easy for someone like me. i almost feel bad for him, or atleast i would if he didn't start it. or atleast i would if i was capable of feeling remorse also. after lying through my teeth and eviscerating the prospects of 2 potential lovers, i exit the scene feeling Nothing. because feelings arent exactly something i do"
 
     n "and on my way out, i just cant help but overhear an exchange of words i happen to find most intriguing"
+
+    nvl clear
 
     cl "Yeah, It's not really much of a surprise considering it's him. But, well... You didn't hear it from me. But someone told me he was actually cheating!" #make this italics
 
@@ -345,13 +358,15 @@ label cheat:
 
     #eliza is sitting alone at the lunch table
 
-    hide eliza with dissolve
+    #hide eliza with dissolve commenting this out cuz maybe its important idk
 
     show overlay cafeteria with fade
 
     show eliza smug silent at center with dissolve
 
-    n "ah, the cafeteria. the classic location for Reconnaissance. at least, to those that still have some sense left in them"
+    n "ah, the cafeteria. the classic location for Reconnaissance. that is, for those that still have some sense left in them"
+
+    hide eliza smug silent with dissolve
 
     n "sitting alone at lunch everyday minus the occasional visit from emma might seem \"really sad\" and like im some sort of \"friendless loser\" as some have said. in all actuality, i am actually much closer to a \"really not sad friendless winner.\" because being by myself means being by the de facto smartest Bitch in the school, no holds barred. and thats a very, very powerful ally to have"
 
@@ -366,49 +381,74 @@ label cheat:
     nvl clear
 
     n "well well well"
-    n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but it makes itself a Welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? i think not!"
+    n "it seems my plan has taken effect. maybe a little bit Too well, if that were even possible. im not sure where breaking in and stealing the answer sheet came from, but it makes itself a Welcome addition to the canon. besides, is it really \"lying\" or \"defamation\" if its something he would definitely do anyways and also he deserves it? i think not"
 
-    n "nothing left to do now but monitor the situation..."
+    n "nothing left to do but monitor the situation..."
 
+    # end scene
+    
+    show overlay hallway with fade
 
-    show eliza smug silent at left with move
+    show eliza happy at left with move
     show emma happy at right with dissolve
 
     em "LIZA!!!!!"
     nvl clear
-    show eliza smug talking
 
     ez "good evening, emma"
 
     em "Congrats again on placing second!!!"
 
+    hide eliza happy with dissolve
+
+    show eliza neutral at left with dissolve
+
     ez "i think you mean \"first\" that is assuming were talking about the non cheater ranking and if we are not i think i would like to end this conversation before i get really upset but anyways thank you"
 
-    n "unbenownst to her, i dont *really* feel thankful at all. but thats just how it goes with us. its just too damn easy to pull one over on her. in reality, i expunge any and all \"gratefulness\" toxins from my body once a year on thanksgiving (which i dont celebrate because i celebrate thankstaking instead) sort of like the purge"
+    hide eliza neutral with dissolve
+    hide emmy happy with dissolve
+
+    n "unbenownst to her, i dont *really* feel thankful at all. but thats just the way emma is. its just too damn easy to pull one over on her." 
+    
+    n "in reality, i expunge any and all \"gratefulness\" toxins from my body once a year on thanksgiving (which i dont celebrate because i celebrate thankstaking instead) sort of like the purge"
+
+    nvl clear
+
+    show emma more confused at right with dissolve
 
     em "Ohhh yeah I forgot. It's crazy!!! Can you believe that apparently he BROKE into the school to steal a bunch of stuff??? Guess he just decided to make a stop for the answer sheet as well."
     
     nvl clear
+
+    show eliza neutral at left with dissolve
     
     ez "i can definitely believe that because he has venom coursing through his veins which i have been trying to explain to you for literally like a year now but whatever i guess you learned your lesson now"
 
-    show emma stareyed
+    hide emma more confused with dissolve
+
+    show emma stareyed at right with dissolve
 
     em "I know right!!! Isn't that cool???"
 
-    show eliza confused
+    hide eliza neutral with dissolve
+
+    show eliza neutral at left with dissolve
 
     ez "what"
 
     ez "no"
 
-    show eliza neutral
-
     ez "stealing is basically the least cool thing there is i would challenge you to name a single thing less cool than stealing. ill wait. they teach you this in school. they teach you this in Kindergarden. do you not remember the song?"
 
-    show emma more confused
+    hide emma stareyed with dissolve
+
+    show emma browraise at right with dissolve
 
     em "Uhhhhh, no? Wouldn't I have been like 5? :p"
+
+    hide eliza neutral with dissolve 
+
+    show eliza pensive at left with dissolve
 
     ez "wow"
 
@@ -416,17 +456,39 @@ label cheat:
 
     ez "because i cant promise ill be able to protect you when push comes to shove"
 
+    hide eliza pensive
+
+    show eliza neutral at left
+
     ez "im sorry"
 
-    show emma happy
+    show emma tongue at right with dissolve
 
-    em ":ppp I can handle myself just fine, thank you! Besides, you're making a mountain out of a molehill. I dunno, to me it's just really cool!" 
+    em ":ppp I can handle myself just fine, thank you!"
+
+    hide emma tongue with dissolve
+
+    show emma happy at right with dissolve 
+    
+    em "Besides, you're making a mountain out of a molehill. I dunno, to me it's just really cool!" 
+
+    hide emma happy with dissolve
+
+    hide eliza neutral with dissolve
+
+    show emma arms together at center with dissolve
     
     em "Imagine the scene!! Partners in crime, Alex and Emma, on an epic bank heist!!!!"
 
-    em  "There's a ton of close calls on the way there, but by just an inch, we manage to snag the huge shiny diamond! Then, after we've successfully made our great escape, we take off our masks and marvel at our prize. Then, he turns to me, stars in his eyes, and says the perfect words~"
+    em  "There's a ton of close calls on the way there, but by just an inch, we manage to snag the shiny diamond! Then, after we've successfully made our great escape, we take off our masks and marvel at our prize. Then, he turns to me, stars in his eyes, and says the perfect words~"
+
+    hide emma arms together with dissolve
+
+    show emma colonthree blush at center with dissolve
 
     em "You know... Emma... This may be worth 300 zillion dollars..... But from where im sitting........ The only gem i see is-" 
+
+    show eliza neutral at left
 
     ez "nothing about this scenario interests me or means anything to me at all. goodbye"
     # end scene
@@ -1031,6 +1093,8 @@ label route_3:
 
     em "There's no other \"males\" to boil to death with!!! Have you seen the average guy in this school??? They're all animals!! I'd rather boil to death on by myself!!"
 
+    # ctrl f here
+
     hide eliza happy with dissolve
 
     show eliza nefarious at left with dissolve
@@ -1139,19 +1203,29 @@ label route_3:
 
     n "ok. i am now off the phone with Ms GoodyTwoShoes representative of PussyAssBitchesHugeFuckingCowards incorporated and am now reporting back to my only superior in the world (me) ok so basically we didn't get quite as sweet a deal as we were hoping for but our foot is now wedged firmly in the door and you could never make it budge unless you filed a Restaining order which would be more annoying than just giving me what i want in the first place"
 
-    n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. because. call me a weird orange lizard with fire on its tail the way i am a \"Charm Master\""
+    n "now all thats left to do is push her Psychological buttons, which, speaking of video games, should not be too hard for someone of my calibur. because. call me a strange orange lizard with fire on its tail the way i am a \"Charm Master\""
 
     n "you know, i actually almost feel Bad for tricking her into thinking another girl stole her crush. and then abusing her trust in me. in order try to ruin someone elses life. for my own selfish ends. i am just about this close to feeling bad over it. but as they say, \"Close\" only counts in horseshoes and hand grenades. the sorts of things i stay Far away from"
 
     # end scene
+    hide overlay hallway with fade
+    show overlay classroom with fade
 
-    show overlay classroom with dissolve
+    show emma stareyed at right with dissolve
 
     em "PSSST!! Liza, should I go for it??"
 
+    show eliza neutral at left with dissolve
+
     ez "proceed"
 
-    em "Hey, did you hear that whole Alex and Katie thing?"
+    hide eliza neutral with dissolve
+
+    hide emma stareyed with dissolve
+    
+    show emma confused more at center with dissolve
+
+    em "Hey, did you hear about that whole Alex and Katie thing??"
 
     cl "Nah, what happened?"
 
@@ -1159,45 +1233,123 @@ label route_3:
 
     cl "Oh, huh. Was there, like, something else that happened?"
 
-    em "Well sorta. She hasn't been in for like a day or 2 right? Word is she's playing hooky cuz she was that grossed out by him!!"
+    em "Well sorta. She hasn't been in for like a day or 2 right? Word is she's playing hooky cuz he totally grossed her out!!"
 
     cl "...Aren't you like, super into him or something?"
+
+    hide emma confused with dissolve
+
+    show emma pursed at center with dissolve
+
+    # ctrl f here
 
     em "What??? EW!! No! Don't remind me! That was just a phase, believe me, I'm WAY over him now."
 
     cl "If you say so."
 
+    hide emma pursed with dissolve
+
+    show emma stareyed at right with dissolve
+
     em "PSSST!! Liza, how'd I do??"
+
+    show eliza happy at left with dissolve
 
     ez "you did well my pupil but we still have a long road ahead of us. how shall we expand on our campaign of deception. we could say that perhaps he still watches childish cartoons for Babies. or to build on that idea. perhaps he even still wears diapers"
 
-    em "Huh?? Those sound boring! I wanna BURY him!!!"
+    hide emma stareyed with dissolve
+
+    show emma browraise at right with dissolve
+
+    em "Huh?? Those sound boring!"
+
+    hide emma stareyed with dissolve
+
+    show emma arms together at right with dissolve
+    
+    em "I wanna BURY him!!!"
+
+    hide eliza happy with dissolve
+
+    show eliza confused at left with dissolve
 
     ez "uh huh"
 
     ez "what exactly do you mean by that"
 
-    em "Honestly, I'm just embarassed I was ever into him to begin with!!! I mean look at him! I'm way out of his league!! I have no idea what the hell I was thinking. Lets go for something REALLY bad!!!"
+    hide emma arms together with dissolve
+
+    show emma tongue at right with dissolve
+
+    em "Honestly, I'm just embarassed I was ever into him to begin with!!! I mean look at him! I'm way out of his league!! I have no idea what the hell I was thinking!" 
+    
+    hide emma tongue with dissolve
+
+    show emma stareyed at right with dissolve
+
+    em "Lets go for something REALLY bad!!!"
+
+    hide eliza confused with dissolve
+    
+    show eliza neutral at left with dissolve
 
     ez "well yes this is basically exactly what i was trying to explain to you"
 
-    ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was making me very frustrated"
+    hide eliza neutral with dissolve
 
-    ez "and just like dog poop, we are about to totally Smear him. and ruin his good name"
+    show eliza happy at left with dissolve
 
-    em "Ew!!"
+    ez "here stands before me a Fine Maiden fainting out of Love Shock every time she sees a piece of dog poop on the ground. do you understand why this situation was making me Very frustrated"
 
-    ez "sorry. that was actually a very regretable thing to say"
+    hide eliza happy with dissolve
 
-    em "I don't actually care, it was funny! You're really funny, Eliza. Y'know I feel bad for never telling you. But you're a super cool girl, and I've always thought so!"
+    show eliza smug talking at left with dissolve
+
+    ez "and just like dog poop, he is about to get absolutely Smeared. as we ruin his good name"
+
+    hide emma stareyed with dissolve
+
+    show emma pursed at right with dissolve
+
+    em "Ew."
+
+    hide eliza smug talking with dissolve
+
+    show eliza pensive at left with dissolve
+
+    ez "sorry. that was actually a very regrettable thing to say"
+
+    hide emma pursed with dissolve
+
+    show emma happy at right with dissolve
+
+    em "I don't actually care, it was funny! You're really funny, Eliza." 
+    
+    em "Y'know I feel bad for never telling you. But you're a super cool girl! and I've always thought so."
+
+    hide eliza pensive with dissolve
+
+    show eliza confused at left with dissolve
 
     ez "huh"
 
-    em "Like, you're just so sure about everything. You never let anything dumb bog you down, not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
+    hide emma happy with dissolve
+
+    show emma stareyed at right with dissolve
+
+    em "Like, you're just so sure about everything. You never let anything dumb get you down, not like I do. And you just don't give a shit about what anyone thinks. It's cool!!"
+
+    hide eliza confused with dissolve
+
+    show eliza pensive at left with dissolve
 
     ez "i am not exactly sure how to respond to that"
 
     ez "also. it is sort of Odd hearing you swear"
+
+    hide emma stareyed with dissolve
+
+    show emma sad at right with dissolve
 
     em "Oh!!! Is it bad??"
 
@@ -1207,57 +1359,124 @@ label route_3:
 
     ez "i mean i guess i dont understand exactly what youre asking me but no it doesnt bother me. it is just surprising. is all"
 
+    hide emma sad with dissolve
+
+    show emma arms together at right with dissolve
+
     em "Fuckshit bitch dicks piss!!!"
+
+    hide eliza pensive with dissolve
+
+    show eliza neutral at left with dissolve
 
     ez "ok. please never do that again"
 
+    hide emma arms together with dissolve
+
+    show emma sad at right with dissolve
+
     em "Uhmm... Understood!!"
+
+    hide emma sad with dissolve
+
+    show emma happy at right with dissolve
 
     em "Anyways, I guess we should probably get going now."
 
-    em "Next time I see you, I'll have thought up something that'll blow you away!"
+    hide emma happy with dissolve
+
+    show emma arms together at right with dissolve
+
+    em "Next time I see you, I'll have thought up something that'll *blow you away!*"
+
+    hide eliza neutral with dissolve
+
+    show eliza happy at left with dissolve
 
     ez "ok. i am looking forward to it"
 
+    hide emma arms together with dissolve
+
+    show emma happy at right with dissolve
+
     em "Byebye!!"
+
+    hide emma happy with dissolve
 
     ez "toodles"
 
+    hide 
+
     n "ok. i do not know exactly what the Fuck is going on with her. but i guess i am getting exactly what i wanted. so i cant complain. even though i think i am going to anyway"
 
-    n "it is nice that she has finally Recognized my Authority as Top Dog. it makes me feel seen and respected and Powerful. but. and i cannot believe i am saying this. maybe a little Too powerful. i did not ever think of this. but if someone hangs on to your words and opinions very strongly it actually sort of feels like a big uncomfortable Weight as if what i say has a Large effect on someone elses emotional state or how they see themselves which could be Bad considering i am just a teenager whos opinions on things maybe should not be taken to heart. but thankfully my opinions on everything are objectively correct so that doesnt matter."
+    n "it is nice that she has finally Recognized my Authority as Top Dog. it makes me feel seen and respected and Powerful. but. and i cannot believe i am saying this. maybe a little Too powerful."
 
-    n "i am also slightly Scared of her, not in a way that would i am a perhaps a coward. more like how God sometimes fears his own creations. i will just make sure she lets me steer the ship on this operation and she does not swerve us into any Monkey Business that could potentially be undesirable. legally or otherwise"
+    nvl clear 
+    
+    n "i did not ever think of this. but if someone hangs on to your words and opinions very strongly it actually sort of feels like a big uncomfortable Weight as if what i say has a Large effect on someone elses emotional state or how they see themselves which could be Bad considering i am just a teenager whos opinions on things maybe should not be taken to heart but thankfully my opinions on everything are objectively correct so that doesnt matter."
+
+    n "i am also slightly Scared of her, not in a way that would imply that i am a perhaps a coward. more like how God sometimes fears his own creations. i will just make sure she lets me steer the ship on this operation and she does not swerve us into any Monkey Business that could potentially be undesirable. legally or otherwise"
+
+    nvl clear
 
     n "i dont know exactly why i care though. because honestly. now that shes over her phase with my Arch Nemesis i kind of Dont really remember why i even care about him in the first place. he is actually kind of very boring. maybe i was just tired of having his name screeched in my ear everyday. and now that thats not a concern i can rest easy. im glad she has an extreme vitriolic vendetta against him, because thats about as good as proof as any that you are completely and totally Over someone"
 
     n "also something happened to me when she was talking about how awesome i am. inside my Stomach. i have never felt it before, and i did not like it. i assume there are Pills i can take so that that does not happen again"
 
+    nvl clear
+
     # end scene
 
-    # cafeteria
+    hide overlay classroom with fade
+    show overlay cafeteria with fade
+
+    show emma stareyed at right with dissolve
 
     em "HEY!!! Liza!!! Been looking for ya!"
 
-    ez "hello. you mentioned something about an idea that would \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me"
+    show eliza happy at left with dissolve
 
-    em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" 
+    ez "hello. you mentioned something about an idea that would, \"rock my socks off.\" so to speak. i am just itching to hear what you have cooked up for me"
+
+    em "Yeah!!!! I'm gonna get up on the table and tell the whole school that hes gonna kill everyone!!!! I brought a gun to school and put it in his bag while he wasn't looking!" # ctrl f here
+
+    hide eliza happy with dissolve
+
+    show eliza confused at left with dissolve
 
     ez "um"
 
-    ez "are you serious about that. because that sounds" 
+    ez "are you serious. because that sounds" 
+
+    hide emma stareyed with dissolve
+
+    show emma crying at right with dissolve
 
     em "It sounds what??? Do you think I shouldn't?????"
 
     ez "er"
 
+    hide eliza confused with dissolve
+
+    show eliza neutral at left with dissolve
+
     ez "no"
 
-    ez "that is perhaps the Best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it. can you follow me somewhere? we need to talk Strategy"
+    hide eliza neutral with dissolve
+
+    show eliza happy at left with dissolve
+
+    ez "that is perhaps the Best idea i have ever heard in my entire life. perhaps even a little Too good. so let us take a second to think of how best to go about it before we proceed. can you follow me somewhere? we need to talk Strategy"
+
+    hide emma crying with dissolve
+
+    show emma arms together at right with dissolve
 
     em "Ok!!!!!"
 
     # end scene
+
+    # NOTE im leaving this blank for now, will most likely come back to it to add the yuri sprites and stuff. but this can *technically* work with just the cg so priority wise im just gonna flesh out the other arcs first
 
     # emma follows eliza to an empty classroom
 
