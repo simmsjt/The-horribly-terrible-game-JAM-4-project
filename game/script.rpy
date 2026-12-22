@@ -26,6 +26,8 @@ image eliza flushed = "eliza/elizaflushed.png"
 image eliza nefarious = "eliza/elizanefarious.png"
 image eliza pensive = "eliza/elizapensive.png"
 image eliza tears = "eliza/elizatears.png"
+image eliza confused2 = "eliza/elizaconfused2.png"
+image eliza pensive2 = "eliza/elizamorepensive.png"
 
 #Emma Sprites
 image emma happy = "emma/emmahappy.png"
@@ -43,6 +45,7 @@ image emma browraise = "emma/emmabrowraise.png"
 image emma colonthree = "emma/emmacolonthree.png"
 image emma colonthree blush = "emma/emmacolonthreeblush.png"
 image emma arms together = "emma/emmahandsclasped.png"
+image emma browraise2 = "emma/emmabrowraise2.png"
 
 #Alex Sprites
 image alex neutral = "alex/alexneutral.png"
@@ -1599,7 +1602,7 @@ label route_3:
     
     ez "from the very first moment you spoke to me"
 
-    show eliza pensive
+    show eliza neutral
     
     ez "i have been Manipulating you"
 
@@ -1608,8 +1611,6 @@ label route_3:
     em "What???? How?"
 
     ez "in every way. im sorry. but our friendship. this whole time"
-
-    show eliza neutral
     
     ez "its all been fake"
 
@@ -1663,7 +1664,7 @@ label route_3:
 
     em "Why?"
 
-    show eliza neutral
+    show eliza pensive2
 
     ez "because you were such a good little girl only a few days ago, and then i convince you to do this and to do that. and now all of a sudden youve brought a gun to school"
 
@@ -1703,7 +1704,7 @@ label route_3:
     
     em "Be proud?"
 
-    show eliza pensive
+    show eliza pensive2
 
     ez "..."
 
@@ -1713,13 +1714,23 @@ label route_3:
 
     ez "i dont think you really changed"
 
+    show eliza pensive
+
     ez "i think. youre just really upset right now"
+
+    show emma browraise
 
     em "Huh? About what??"
 
+    show eliza neutral
+
     ez "emma, youre not *really* over him, are you?"
 
-    em "Of course I am!!! That little four eyed fuckface? What are you on about??"
+    show emma colonthree
+
+    em "Of course I am!!! That little four eyed fucker? What are you trying to say??"
+
+    ez "pensive"
 
     ez "well"
 
@@ -1727,27 +1738,47 @@ label route_3:
 
     em "I-"
 
+    show emma sad
+
     em "..."
 
     em "I guess, maybe you do have a point..."
 
+    show eliza blush
+
     ez "oh. thats the other thing. i lied about the katie thing"
+
+    show eliza pensive2
 
     ez "sorry"
 
+    show emma colonthree
+
     em "WHAT??????? WHY???"
+
+    show eliza confused2
 
     ez "um"
 
+    show eliza pensive2
+
     ez "i guess i dont actually know"
+
+    show eliza neutral
 
     ez "i was upset that he stole first place from me. but also. i dont really know if i care about that anymore. and i am starting to wonder to what extent i ever really did"
 
+    show eliza pensive
+
     ez "i think maybe i hated him because i was just tired of hearing you talk about him all the time. and i felt like if you ended up getting with him. you would probably just end up forgetting about me"
+
+    emma sad
 
     em "I would never do that!"
 
     ez "ok"
+
+    show elize neutral
 
     ez "thank you"
 
@@ -1755,33 +1786,57 @@ label route_3:
 
     ez "no"
 
+    show eliza pensive
+
     ez "i guess..."
+
+    show eliza pensive2
 
     ez "hm."
 
+    show emma browraise
+
     em "?"
 
+    show eliza neutral
+
     ez "could we maybe continue this conversation Another time?"
+
+    show emma colonthree
 
     em "No!!"
 
     ez "why not"
 
+    show emma colonthree blush
+
     em "Because we need to talk!! Now!"
+
+    show eliza pensive
 
     ez "ok"
 
     ez "well um"
 
+    show eliza pensive2
+
     ez "can you just not tell anybody anything i say"
+
+    show emma tongue
 
     em "Well duh."
 
     ez "ok"
 
+    show eliza pensive
+
     ez "um"
 
+    show eliza neutral
+
     ez "i never thought badly of you. but ive always felt like you were much greater than me. as a person. so it was strange to me that you wanted to be my friend. and i assumed i would never be your priority. if there was someone else that you were more excited about"
+
+    show emma sad
 
     em "Why do you think that??"
 
@@ -1789,29 +1844,53 @@ label route_3:
 
     em "That I'm so far above you?"
 
+    show eliza pensive
+
     ez "i dont know"
 
     ez "you have so many friends, you get along with everyone, you always get so excited over everything"
+
+    show eliza neutral
     
     ez "you seem really happy"
 
-    em "I... I feel like that's all pretty normal. I don't think I'm special or like I'm above anyone else. Is that how you see me?"
+    show emma browraise2
+
+    em "I... I feel like that's all pretty normal. I don't feel like I'm special or above anyone else." 
+
+    show emma sad
+    
+    em "Is that how you see me?"
 
     ez "well yeah"
 
-    ez "i've always envied you and your normal life" 
+    ez "ive always envied you and your normal life" 
+
+    show eliza pensive2
     
     ez "so much. that it actually kind of hurts"
 
-    em "Why do you need to be normal? I don't want a normal Liza."
+    show emma colonthree blush
+
+    em "Why do you need to be normal? I don't want a normal Liza!"
+
+    show eliza neutral
 
     ez "i want a normal liza"
 
-    ez "i dont want to feel like a manipulator or a bad guy or get angry or look down on anyone. and i dont want to feel like a different species than everyone else. do you understand? it really hurts"
+    show eliza pensive
+
+    ez "i dont want to feel like a manipulator or a bad guy or get angry or look down on anyone. and i dont want to feel like a different species than everyone else. 
+    
+    ez "do you understand? it really hurts"
+
+    show emma sad
 
     em "..."
 
     em "Liza..."
+
+    show eliza neutral
 
     ez "sorry"
 
@@ -1821,29 +1900,51 @@ label route_3:
 
     ez "what do you mean"
 
+    show emma idk
+
     em "Why do you think I started acting all weird? This whole time, all I really wanted was to be like you."
 
     ez "huh"
 
     ez "i dont want you to be like me"
 
+    show emma colonthree blush
+
     em "But I want me to be like you!! My whole life, I've always felt like just another girl. And I thought, if only I just found the one, and somebody finally chose me, I'd finally feel like I was special instead of just a throwaway."
 
-    em "But that never happened, and that only made me feel worse. But you don't even care about things like that! You compare the things I want so bad i lose sleep at night to being boiled alive in a pot without even thinking twice about it and then move on with your life without a care!! Why wouldn't I want to be like you? Oh, you're also super duper funny, for the record!"
+    show emma tongue
+
+    em "But that never happened, and that only made me feel worse."
+
+    show emma stareyed
+    
+    em "But you don't even care about things like that! You compare the things I want so bad i lose sleep at night to being boiled alive in a pot without even thinking twice about it and then move on with your life without a care!! Why wouldn't I want to be like you? Oh, you're also super duper funny, for the record!"
 
     ez "is that really what you think?"
 
     em "Yes!!!"
 
+    show eliza pensive2
+
     ez "   "
+
+    show eliza blush    
 
     ez "sorry"
 
+    show eliza tears
+
     ez "im not crying. theres just. Something in my eye"
+
+    show emma happy
 
     em "Silly..."
 
-    # emma wipes her tears
+    hide emma with dissolve
+    
+    hize eliza with dissolve
+
+    # emma wipes her tears, insert cg
 
     ez "   "
 
@@ -1853,31 +1954,49 @@ label route_3:
 
     ez "i love you"
 
+    show emma colonthree blush at right with dissolve
+
     em "DAWWWW!! I love you too, Liza!"
+
+    show eliza blush at left with dissolve
 
     ez "that feels"
 
     ez "really. really good. to hear you say"
 
-    ez "but. i dont know if we really mean the same thing when we say that"
+    ez "but. i dont know if we really mean the same thing. when we say that"
+
+    show emma browraise
 
     em "Huh? What do you mean?"
 
     ez "I kind of meant. as more than a friend"
 
+    show emma pursed
+
     em "Like..."
+
+    show emma happy
 
     em "A best friend?"
 
     ez "um"
 
-    ez "i kind of meant love as in. the kind where you hold hands. and one day get Married"
+    ez "i kind of meant love as in. the kind where you hold hands. and maybe one day get Married"
 
-    em "HUH?????"
+    show emma sad
 
-    em "BUT WE'RE BOTH GIRLS???????"
+    em "Huh?????"
+
+    show emma browraise
+
+    em "But we're both girls?"
+
+    show eliza confused2
 
     ez " "
+
+    show emma stareyed
 
     em "YOU CAN DO THAT???????????"
 
@@ -1887,15 +2006,22 @@ label route_3:
 
     ez "yes"
 
-    # bell rings
+    # bell rings sfx
+
+    show emma happy
 
     em "Oh!!! Looks like lunch is over!" 
 
     em "We'll definitely talk later! God, that never even crossed my mind!!"
 
+    show emma confused
+
     em "Oh! Before I leave-"
 
-    # emma kisses eliza 
+    hide emma with dissolve
+    hide eliza with dissolve
+
+    # emma kisses eliza, insert cg
 
     em "Seeya!!!!<3"
 
